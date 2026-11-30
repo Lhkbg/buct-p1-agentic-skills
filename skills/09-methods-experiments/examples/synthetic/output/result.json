@@ -1,0 +1,340 @@
+{
+  "deliverable_filename": "methods.md",
+  "language": "zh-CN",
+  "audience": "需要复核并重做实验的科研人员",
+  "required_sections": [
+    "方法步骤",
+    "训练设置",
+    "验证设置",
+    "测试设置",
+    "数据集与划分",
+    "基线与评价",
+    "复现命令与限制"
+  ],
+  "required_artifacts": [
+    "methods.md",
+    "parameter_table.md",
+    "evidence_index.md",
+    "author_questions.md",
+    "reproducibility.md",
+    "result.json"
+  ],
+  "custom_contract_field": {
+    "preserve_exactly": true
+  },
+  "case_id": "synthetic-methods-001",
+  "status": "success",
+  "artifacts": {
+    "manuscript": "methods.md",
+    "parameter_table": "parameter_table.md",
+    "reproducibility": "reproducibility.md",
+    "author_questions": "author_questions.md",
+    "evidence_index": "evidence_index.md",
+    "methods_plan": "methods_plan.json",
+    "qa_report": "qa_report.json",
+    "change_records": "change_records.json"
+  },
+  "sources": [
+    {
+      "source_path": "materials/baseline.md",
+      "bytes": 176,
+      "sha256": "sha256:0ebe93485f2b27aefe16d8a43ea1ffc85022543c9512d3612ccb254edac3f71f",
+      "media_type": "text",
+      "used_by": [
+        "baselines[0].budget",
+        "baselines[0].metrics[0].repeats",
+        "baselines[0].metrics[0].seed_set",
+        "baselines[0].metrics[0].statistic",
+        "baselines[0].name",
+        "baselines[0].same_budget",
+        "baselines[0].version",
+        "plan.baselines[0].budget.evidence[0]",
+        "plan.baselines[0].evidence[0]",
+        "plan.baselines[0].metrics[0].repeats.evidence[0]",
+        "plan.baselines[0].metrics[0].seed_set.evidence[0]",
+        "plan.baselines[0].metrics[0].statistic.evidence[0]",
+        "plan.baselines[0].same_budget.evidence[0]",
+        "plan.baselines[0].version.evidence[0]"
+      ]
+    },
+    {
+      "source_path": "materials/config.yaml",
+      "bytes": 450,
+      "sha256": "sha256:a949ba1c3bedb128752cb137a95afac72da22d336c3da5e05d71907b577eb6ef",
+      "media_type": "text",
+      "used_by": [
+        "parameters[0]",
+        "parameters[1]",
+        "parameters[2]",
+        "plan.parameters[0].evidence[0]",
+        "plan.parameters[1].evidence[0]",
+        "plan.parameters[2].evidence[0]",
+        "plan.reproducibility.code_version.evidence[0]",
+        "plan.reproducibility.commands[0].command.evidence[0]",
+        "plan.reproducibility.commands[1].command.evidence[0]",
+        "plan.reproducibility.commands[2].command.evidence[0]",
+        "reproducibility.code_version",
+        "reproducibility.commands[0].command",
+        "reproducibility.commands[1].command",
+        "reproducibility.commands[2].command"
+      ]
+    },
+    {
+      "source_path": "materials/dataset.md",
+      "bytes": 871,
+      "sha256": "sha256:5517b0851b5d0366a32ddf485825a064fc4d5661711b59421e3bb17af34b26b3",
+      "media_type": "text",
+      "used_by": [
+        "datasets[0].name",
+        "datasets[0].size",
+        "datasets[0].splits[0].count",
+        "datasets[0].splits[0].proportion",
+        "datasets[0].splits[0].random_method",
+        "datasets[0].splits[0].seed",
+        "datasets[0].splits[1].count",
+        "datasets[0].splits[1].proportion",
+        "datasets[0].splits[1].random_method",
+        "datasets[0].splits[1].seed",
+        "datasets[0].splits[2].count",
+        "datasets[0].splits[2].proportion",
+        "datasets[0].splits[2].random_method",
+        "datasets[0].splits[2].seed",
+        "datasets[0].version",
+        "limitations[0]",
+        "limitations[1]",
+        "plan.datasets[0].evidence[0]",
+        "plan.datasets[0].size.evidence[0]",
+        "plan.datasets[0].splits[0].count.evidence[0]",
+        "plan.datasets[0].splits[0].proportion.evidence[0]",
+        "plan.datasets[0].splits[0].random_method.evidence[0]",
+        "plan.datasets[0].splits[0].seed.evidence[0]",
+        "plan.datasets[0].splits[1].count.evidence[0]",
+        "plan.datasets[0].splits[1].proportion.evidence[0]",
+        "plan.datasets[0].splits[1].random_method.evidence[0]",
+        "plan.datasets[0].splits[1].seed.evidence[0]",
+        "plan.datasets[0].splits[2].count.evidence[0]",
+        "plan.datasets[0].splits[2].proportion.evidence[0]",
+        "plan.datasets[0].splits[2].random_method.evidence[0]",
+        "plan.datasets[0].splits[2].seed.evidence[0]",
+        "plan.datasets[0].version.evidence[0]",
+        "plan.limitations[0].evidence[0]",
+        "plan.limitations[1].evidence[0]",
+        "plan.reproducibility.data_access.evidence[0]",
+        "plan.steps[1].evidence[0]",
+        "reproducibility.data_access",
+        "steps[1]"
+      ]
+    },
+    {
+      "source_path": "materials/environment.txt",
+      "bytes": 97,
+      "sha256": "sha256:5677602159acef6f69d6530ca7c63b567d3411224444200c0c6922e63b9b2a1a",
+      "media_type": "text",
+      "used_by": [
+        "plan.reproducibility.environment.evidence[0]",
+        "plan.settings[0].software_versions.evidence[0]",
+        "plan.settings[1].software_versions.evidence[0]",
+        "plan.settings[2].software_versions.evidence[0]",
+        "reproducibility.environment",
+        "settings[0].software_versions",
+        "settings[1].software_versions",
+        "settings[2].software_versions"
+      ]
+    },
+    {
+      "source_path": "materials/test.log",
+      "bytes": 155,
+      "sha256": "sha256:82273f4f69197adcd4ea8f5231b99904705710bc15b086000e4346e18d97fd26",
+      "media_type": "text",
+      "used_by": [
+        "evaluation[0].metrics[0].repeats",
+        "evaluation[0].metrics[0].seed_set",
+        "evaluation[0].metrics[0].statistic",
+        "plan.evaluation[0].metrics[0].repeats.evidence[0]",
+        "plan.evaluation[0].metrics[0].seed_set.evidence[0]",
+        "plan.evaluation[0].metrics[0].statistic.evidence[0]",
+        "plan.settings[2].hardware.evidence[0]",
+        "plan.settings[2].repeats.evidence[0]",
+        "plan.settings[2].seed.evidence[0]",
+        "settings[2].hardware",
+        "settings[2].repeats",
+        "settings[2].seed"
+      ]
+    },
+    {
+      "source_path": "materials/train.log",
+      "bytes": 461,
+      "sha256": "sha256:cc6639703a0468e5185792591b33ddf539e56b51b8bff7dd4b2d07bdf3949e8c",
+      "media_type": "text",
+      "used_by": [
+        "plan.settings[0].hardware.evidence[0]",
+        "plan.settings[0].repeats.evidence[0]",
+        "plan.settings[0].seed.evidence[0]",
+        "plan.settings[1].hardware.evidence[0]",
+        "plan.settings[1].repeats.evidence[0]",
+        "plan.settings[1].seed.evidence[0]",
+        "plan.steps[0].evidence[0]",
+        "plan.steps[2].evidence[0]",
+        "settings[0].hardware",
+        "settings[0].repeats",
+        "settings[0].seed",
+        "settings[1].hardware",
+        "settings[1].repeats",
+        "settings[1].seed",
+        "steps[0]",
+        "steps[2]"
+      ]
+    },
+    {
+      "source_path": "materials/train.py",
+      "bytes": 568,
+      "sha256": "sha256:50a2c3f36885b438b9ff93668245d26608a62ceaefcd726c47ab814e40be1061",
+      "media_type": "text",
+      "used_by": [
+        "plan.steps[0].evidence[1]",
+        "steps[0]"
+      ]
+    }
+  ],
+  "uncertainty": [],
+  "change_records": [
+    {
+      "sequence": 1,
+      "action": "read_inputs",
+      "case_id": "synthetic-methods-001",
+      "task_sha256": "sha256:798c9d40a770faf1bce007610181a5ffc05ff83bee30bcd5c92b2a99f711fc8f",
+      "materials": [
+        {
+          "source_path": "materials/baseline.md",
+          "sha256": "sha256:0ebe93485f2b27aefe16d8a43ea1ffc85022543c9512d3612ccb254edac3f71f"
+        },
+        {
+          "source_path": "materials/config.yaml",
+          "sha256": "sha256:a949ba1c3bedb128752cb137a95afac72da22d336c3da5e05d71907b577eb6ef"
+        },
+        {
+          "source_path": "materials/dataset.md",
+          "sha256": "sha256:5517b0851b5d0366a32ddf485825a064fc4d5661711b59421e3bb17af34b26b3"
+        },
+        {
+          "source_path": "materials/environment.txt",
+          "sha256": "sha256:5677602159acef6f69d6530ca7c63b567d3411224444200c0c6922e63b9b2a1a"
+        },
+        {
+          "source_path": "materials/test.log",
+          "sha256": "sha256:82273f4f69197adcd4ea8f5231b99904705710bc15b086000e4346e18d97fd26"
+        },
+        {
+          "source_path": "materials/train.log",
+          "sha256": "sha256:cc6639703a0468e5185792591b33ddf539e56b51b8bff7dd4b2d07bdf3949e8c"
+        },
+        {
+          "source_path": "materials/train.py",
+          "sha256": "sha256:50a2c3f36885b438b9ff93668245d26608a62ceaefcd726c47ab814e40be1061"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "action": "read_agent_methods_plan",
+      "path": "methods_plan.json",
+      "sha256": "sha256:730eab960588ba6b3de7d5fb4dfcdbf2df5406cf69aadd2070c5204b91055376"
+    },
+    {
+      "sequence": 3,
+      "action": "read_agent_manuscript",
+      "path": "manuscript.md",
+      "sha256": "sha256:de9117d4f3570ba073466e080e398ddee003014e88d011f153a4e2195ffed7fa"
+    },
+    {
+      "sequence": 4,
+      "action": "create_editable_artifact",
+      "path": "methods.md",
+      "sha256": "sha256:de9117d4f3570ba073466e080e398ddee003014e88d011f153a4e2195ffed7fa",
+      "origin": "agent_draft"
+    },
+    {
+      "sequence": 5,
+      "action": "create_editable_artifact",
+      "path": "parameter_table.md",
+      "sha256": "sha256:ffa8d9afae92d920cd312080c9e347f8e81fcfa435cdaba923a355201788dabf",
+      "origin": "agent_methods_plan"
+    },
+    {
+      "sequence": 6,
+      "action": "create_editable_artifact",
+      "path": "reproducibility.md",
+      "sha256": "sha256:6b71b73a5fcaae97bdae10280889ce18afeafcd4d6a2e6062d296c2be5547c69",
+      "origin": "agent_methods_plan"
+    },
+    {
+      "sequence": 7,
+      "action": "create_editable_artifact",
+      "path": "author_questions.md",
+      "sha256": "sha256:dfbf4094c68dc5f574248c405355f7b3075a99d471a1887c7b67b78aec1d2ff9",
+      "origin": "agent_methods_plan"
+    },
+    {
+      "sequence": 8,
+      "action": "create_editable_artifact",
+      "path": "evidence_index.md",
+      "sha256": "sha256:f6a51e78406e309da7bc24c932f12f7e083a7876b774d47157193c6c6ea10bac",
+      "origin": "agent_methods_plan"
+    },
+    {
+      "sequence": 9,
+      "action": "independent_deterministic_qa",
+      "status": "pass",
+      "errors": 0,
+      "open_questions": 0
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "open_questions": 0,
+    "report": "qa_report.json",
+    "official_test": false
+  },
+  "counts": {
+    "parameters": 3,
+    "steps": 3,
+    "settings": 3,
+    "datasets": 1,
+    "baselines": 1,
+    "evaluation": 1,
+    "limitations": 2,
+    "gaps": 0,
+    "materials": 7,
+    "qa_errors": 0,
+    "qa_warnings": 0,
+    "evidence_items": 104
+  },
+  "output_contract": {
+    "deliverable_filename": "methods.md",
+    "language": "zh-CN",
+    "audience": "需要复核并重做实验的科研人员",
+    "required_sections": [
+      "方法步骤",
+      "训练设置",
+      "验证设置",
+      "测试设置",
+      "数据集与划分",
+      "基线与评价",
+      "复现命令与限制"
+    ],
+    "required_artifacts": [
+      "methods.md",
+      "parameter_table.md",
+      "evidence_index.md",
+      "author_questions.md",
+      "reproducibility.md",
+      "result.json"
+    ],
+    "custom_contract_field": {
+      "preserve_exactly": true
+    }
+  },
+  "synthetic": true
+}

@@ -1,0 +1,973 @@
+{
+  "status": "pass",
+  "synthetic": true,
+  "official_test": false,
+  "errors": [],
+  "warnings": [],
+  "open_questions": [],
+  "evidence": [
+    {
+      "target": "plan.parameters[0].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=3"
+    },
+    {
+      "target": "plan.parameters[1].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.parameters[2].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=5"
+    },
+    {
+      "target": "plan.steps[0].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.steps[0].evidence[1]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.py",
+      "locator": "line=15-20"
+    },
+    {
+      "target": "plan.steps[1].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=3"
+    },
+    {
+      "target": "plan.steps[2].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.settings[0].hardware.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[0].software_versions.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[0].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[0].repeats.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[1].hardware.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "plan.settings[1].software_versions.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[1].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "plan.settings[1].repeats.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "plan.settings[2].hardware.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[2].software_versions.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[2].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.settings[2].repeats.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.datasets[0].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.datasets[0].version.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.datasets[0].size.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.datasets[0].splits[0].count.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.datasets[0].splits[0].proportion.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.datasets[0].splits[0].random_method.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.datasets[0].splits[0].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "plan.datasets[0].splits[1].count.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "plan.datasets[0].splits[1].proportion.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "plan.datasets[0].splits[1].random_method.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "plan.datasets[0].splits[1].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "plan.datasets[0].splits[2].count.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "plan.datasets[0].splits[2].proportion.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "plan.datasets[0].splits[2].random_method.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "plan.datasets[0].splits[2].seed.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "plan.evaluation[0].metrics[0].statistic.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.evaluation[0].metrics[0].repeats.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.evaluation[0].metrics[0].seed_set.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.baselines[0].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.baselines[0].version.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.baselines[0].same_budget.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.baselines[0].budget.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "plan.baselines[0].metrics[0].statistic.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.baselines[0].metrics[0].repeats.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.baselines[0].metrics[0].seed_set.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.reproducibility.code_version.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.reproducibility.environment.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1-2"
+    },
+    {
+      "target": "plan.reproducibility.data_access.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "plan.reproducibility.commands[0].command.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=9"
+    },
+    {
+      "target": "plan.reproducibility.commands[1].command.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=10"
+    },
+    {
+      "target": "plan.reproducibility.commands[2].command.evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=11"
+    },
+    {
+      "target": "plan.limitations[0].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=7"
+    },
+    {
+      "target": "plan.limitations[1].evidence[0]",
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "parameters[0]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=3"
+    },
+    {
+      "target": "parameters[1]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=4"
+    },
+    {
+      "target": "parameters[2]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=5"
+    },
+    {
+      "target": "steps[0]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "steps[0]",
+      "evidence_index": 1,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.py",
+      "locator": "line=15-20"
+    },
+    {
+      "target": "steps[1]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=3"
+    },
+    {
+      "target": "steps[2]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=4"
+    },
+    {
+      "target": "settings[0].hardware",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[0].software_versions",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[0].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[0].repeats",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[1].hardware",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "settings[1].software_versions",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[1].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "settings[1].repeats",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/train.log",
+      "locator": "line=3"
+    },
+    {
+      "target": "settings[2].hardware",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[2].software_versions",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[2].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "settings[2].repeats",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=1"
+    },
+    {
+      "target": "datasets[0].name",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "datasets[0].version",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "datasets[0].size",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "datasets[0].splits[0].count",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "datasets[0].splits[0].proportion",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "datasets[0].splits[0].random_method",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "datasets[0].splits[0].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=4"
+    },
+    {
+      "target": "datasets[0].splits[1].count",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "datasets[0].splits[1].proportion",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "datasets[0].splits[1].random_method",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "datasets[0].splits[1].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=5"
+    },
+    {
+      "target": "datasets[0].splits[2].count",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "datasets[0].splits[2].proportion",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "datasets[0].splits[2].random_method",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "datasets[0].splits[2].seed",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=6"
+    },
+    {
+      "target": "evaluation[0].metrics[0].statistic",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "evaluation[0].metrics[0].repeats",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "evaluation[0].metrics[0].seed_set",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/test.log",
+      "locator": "line=2"
+    },
+    {
+      "target": "baselines[0].name",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "baselines[0].version",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "baselines[0].same_budget",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "baselines[0].budget",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=1"
+    },
+    {
+      "target": "baselines[0].metrics[0].statistic",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "baselines[0].metrics[0].repeats",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "baselines[0].metrics[0].seed_set",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/baseline.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "reproducibility.code_version",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=2"
+    },
+    {
+      "target": "reproducibility.environment",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/environment.txt",
+      "locator": "line=1-2"
+    },
+    {
+      "target": "reproducibility.data_access",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=2"
+    },
+    {
+      "target": "reproducibility.commands[0].command",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=9"
+    },
+    {
+      "target": "reproducibility.commands[1].command",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=10"
+    },
+    {
+      "target": "reproducibility.commands[2].command",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/config.yaml",
+      "locator": "line=11"
+    },
+    {
+      "target": "limitations[0]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=7"
+    },
+    {
+      "target": "limitations[1]",
+      "evidence_index": 0,
+      "status": "pass",
+      "detail": "source_excerpt_and_line_matched",
+      "source_path": "materials/dataset.md",
+      "locator": "line=2"
+    }
+  ],
+  "sources": [
+    {
+      "source_path": "materials/baseline.md",
+      "bytes": 176,
+      "sha256": "sha256:0ebe93485f2b27aefe16d8a43ea1ffc85022543c9512d3612ccb254edac3f71f",
+      "media_type": "text",
+      "used_by": [
+        "baselines[0].budget",
+        "baselines[0].metrics[0].repeats",
+        "baselines[0].metrics[0].seed_set",
+        "baselines[0].metrics[0].statistic",
+        "baselines[0].name",
+        "baselines[0].same_budget",
+        "baselines[0].version",
+        "plan.baselines[0].budget.evidence[0]",
+        "plan.baselines[0].evidence[0]",
+        "plan.baselines[0].metrics[0].repeats.evidence[0]",
+        "plan.baselines[0].metrics[0].seed_set.evidence[0]",
+        "plan.baselines[0].metrics[0].statistic.evidence[0]",
+        "plan.baselines[0].same_budget.evidence[0]",
+        "plan.baselines[0].version.evidence[0]"
+      ]
+    },
+    {
+      "source_path": "materials/config.yaml",
+      "bytes": 450,
+      "sha256": "sha256:a949ba1c3bedb128752cb137a95afac72da22d336c3da5e05d71907b577eb6ef",
+      "media_type": "text",
+      "used_by": [
+        "parameters[0]",
+        "parameters[1]",
+        "parameters[2]",
+        "plan.parameters[0].evidence[0]",
+        "plan.parameters[1].evidence[0]",
+        "plan.parameters[2].evidence[0]",
+        "plan.reproducibility.code_version.evidence[0]",
+        "plan.reproducibility.commands[0].command.evidence[0]",
+        "plan.reproducibility.commands[1].command.evidence[0]",
+        "plan.reproducibility.commands[2].command.evidence[0]",
+        "reproducibility.code_version",
+        "reproducibility.commands[0].command",
+        "reproducibility.commands[1].command",
+        "reproducibility.commands[2].command"
+      ]
+    },
+    {
+      "source_path": "materials/dataset.md",
+      "bytes": 871,
+      "sha256": "sha256:5517b0851b5d0366a32ddf485825a064fc4d5661711b59421e3bb17af34b26b3",
+      "media_type": "text",
+      "used_by": [
+        "datasets[0].name",
+        "datasets[0].size",
+        "datasets[0].splits[0].count",
+        "datasets[0].splits[0].proportion",
+        "datasets[0].splits[0].random_method",
+        "datasets[0].splits[0].seed",
+        "datasets[0].splits[1].count",
+        "datasets[0].splits[1].proportion",
+        "datasets[0].splits[1].random_method",
+        "datasets[0].splits[1].seed",
+        "datasets[0].splits[2].count",
+        "datasets[0].splits[2].proportion",
+        "datasets[0].splits[2].random_method",
+        "datasets[0].splits[2].seed",
+        "datasets[0].version",
+        "limitations[0]",
+        "limitations[1]",
+        "plan.datasets[0].evidence[0]",
+        "plan.datasets[0].size.evidence[0]",
+        "plan.datasets[0].splits[0].count.evidence[0]",
+        "plan.datasets[0].splits[0].proportion.evidence[0]",
+        "plan.datasets[0].splits[0].random_method.evidence[0]",
+        "plan.datasets[0].splits[0].seed.evidence[0]",
+        "plan.datasets[0].splits[1].count.evidence[0]",
+        "plan.datasets[0].splits[1].proportion.evidence[0]",
+        "plan.datasets[0].splits[1].random_method.evidence[0]",
+        "plan.datasets[0].splits[1].seed.evidence[0]",
+        "plan.datasets[0].splits[2].count.evidence[0]",
+        "plan.datasets[0].splits[2].proportion.evidence[0]",
+        "plan.datasets[0].splits[2].random_method.evidence[0]",
+        "plan.datasets[0].splits[2].seed.evidence[0]",
+        "plan.datasets[0].version.evidence[0]",
+        "plan.limitations[0].evidence[0]",
+        "plan.limitations[1].evidence[0]",
+        "plan.reproducibility.data_access.evidence[0]",
+        "plan.steps[1].evidence[0]",
+        "reproducibility.data_access",
+        "steps[1]"
+      ]
+    },
+    {
+      "source_path": "materials/environment.txt",
+      "bytes": 97,
+      "sha256": "sha256:5677602159acef6f69d6530ca7c63b567d3411224444200c0c6922e63b9b2a1a",
+      "media_type": "text",
+      "used_by": [
+        "plan.reproducibility.environment.evidence[0]",
+        "plan.settings[0].software_versions.evidence[0]",
+        "plan.settings[1].software_versions.evidence[0]",
+        "plan.settings[2].software_versions.evidence[0]",
+        "reproducibility.environment",
+        "settings[0].software_versions",
+        "settings[1].software_versions",
+        "settings[2].software_versions"
+      ]
+    },
+    {
+      "source_path": "materials/test.log",
+      "bytes": 155,
+      "sha256": "sha256:82273f4f69197adcd4ea8f5231b99904705710bc15b086000e4346e18d97fd26",
+      "media_type": "text",
+      "used_by": [
+        "evaluation[0].metrics[0].repeats",
+        "evaluation[0].metrics[0].seed_set",
+        "evaluation[0].metrics[0].statistic",
+        "plan.evaluation[0].metrics[0].repeats.evidence[0]",
+        "plan.evaluation[0].metrics[0].seed_set.evidence[0]",
+        "plan.evaluation[0].metrics[0].statistic.evidence[0]",
+        "plan.settings[2].hardware.evidence[0]",
+        "plan.settings[2].repeats.evidence[0]",
+        "plan.settings[2].seed.evidence[0]",
+        "settings[2].hardware",
+        "settings[2].repeats",
+        "settings[2].seed"
+      ]
+    },
+    {
+      "source_path": "materials/train.log",
+      "bytes": 461,
+      "sha256": "sha256:cc6639703a0468e5185792591b33ddf539e56b51b8bff7dd4b2d07bdf3949e8c",
+      "media_type": "text",
+      "used_by": [
+        "plan.settings[0].hardware.evidence[0]",
+        "plan.settings[0].repeats.evidence[0]",
+        "plan.settings[0].seed.evidence[0]",
+        "plan.settings[1].hardware.evidence[0]",
+        "plan.settings[1].repeats.evidence[0]",
+        "plan.settings[1].seed.evidence[0]",
+        "plan.steps[0].evidence[0]",
+        "plan.steps[2].evidence[0]",
+        "settings[0].hardware",
+        "settings[0].repeats",
+        "settings[0].seed",
+        "settings[1].hardware",
+        "settings[1].repeats",
+        "settings[1].seed",
+        "steps[0]",
+        "steps[2]"
+      ]
+    },
+    {
+      "source_path": "materials/train.py",
+      "bytes": 568,
+      "sha256": "sha256:50a2c3f36885b438b9ff93668245d26608a62ceaefcd726c47ab814e40be1061",
+      "media_type": "text",
+      "used_by": [
+        "plan.steps[0].evidence[1]",
+        "steps[0]"
+      ]
+    }
+  ],
+  "checks": {
+    "parameters": 3,
+    "steps": 3,
+    "phases": [
+      "testing",
+      "training",
+      "validation"
+    ],
+    "datasets": 1,
+    "baselines": 1,
+    "evidence_items": 104,
+    "evidence_matched": 104,
+    "open_questions": 0,
+    "contract_fields_preserved": true
+  },
+  "limits": [
+    "Exact excerpt/line/page matching proves textual provenance, not semantic entailment or scientific correctness.",
+    "Anchors check only declared facts in their associated blocks; unanchored prose still requires human review.",
+    "Commands are transcribed and checked against sources, not executed against external data or hardware.",
+    "Budget equality, units and conflict declarations rely on agent transcription plus source excerpts; ambiguous semantics need author review."
+  ]
+}

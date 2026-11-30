@@ -1,0 +1,13 @@
+{
+  "fields": [
+    {"name": "case_id", "required": true},
+    {"name": "status", "required": true},
+    {"name": "answer", "required": true},
+    {"name": "assertions", "required": true},
+    {"name": "sources", "required": true},
+    {"name": "uncertainty", "required": true},
+    {"name": "change_records", "required": true},
+    {"name": "task_coverage", "required": true},
+    {"name": "reviewer_note", "required": false, "default": "SYNTHETIC example only; not an official result"}
+  ]
+}

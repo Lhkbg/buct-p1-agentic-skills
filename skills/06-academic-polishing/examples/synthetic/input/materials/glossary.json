@@ -1,0 +1,21 @@
+{
+  "entries": [
+    {
+      "source": "surface plasmon resonance",
+      "approved": "surface plasmon resonance",
+      "variants": ["surface plasma resonance"],
+      "case_sensitive": false,
+      "evidence": [{"source_id": "src1", "locator": "sentence 1"}]
+    }
+  ],
+  "abbreviations": [
+    {
+      "abbr": "SPR",
+      "full_form": "surface plasmon resonance",
+      "first_occurrence": "sentence 1",
+      "scope": "document",
+      "status": "pass"
+    }
+  ],
+  "conflicts": []
+}

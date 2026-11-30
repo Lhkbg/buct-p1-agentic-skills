@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "source_sha256": "68278871765ce24a3c36b969412603170df549245b9bba3da48f8fb84349c65e",
+  "polished_sha256": "d6bf421923516a670278afc4d013dab0c9220656d8344d353b6101393666e805",
+  "source_characters": 173,
+  "polished_characters": 178,
+  "records": 3,
+  "changed": 1,
+  "unchanged": 2,
+  "protected_tokens": {
+    "code": {
+      "source_count": 0,
+      "polished_count": 0,
+      "missing": [],
+      "added": []
+    },
+    "formula": {
+      "source_count": 0,
+      "polished_count": 0,
+      "missing": [],
+      "added": []
+    },
+    "citation": {
+      "source_count": 1,
+      "polished_count": 1,
+      "missing": [],
+      "added": []
+    },
+    "figure_table": {
+      "source_count": 1,
+      "polished_count": 1,
+      "missing": [],
+      "added": []
+    },
+    "number_unit": {
+      "source_count": 3,
+      "polished_count": 3,
+      "missing": [],
+      "added": []
+    }
+  },
+  "semantic_markers": {
+    "qualifier": {
+      "source": [
+        "may",
+        "suggest"
+      ],
+      "polished": [
+        "may",
+        "suggest"
+      ],
+      "missing": [],
+      "added": []
+    },
+    "causal_correlation": {
+      "source": [],
+      "polished": [],
+      "missing": [],
+      "added": []
+    },
+    "negation": {
+      "source": [],
+      "polished": [],
+      "missing": [],
+      "added": []
+    },
+    "condition": {
+      "source": [
+        "under"
+      ],
+      "polished": [
+        "under"
+      ],
+      "missing": [],
+      "added": []
+    },
+    "quantifier": {
+      "source": [
+        "all"
+      ],
+      "polished": [
+        "all"
+      ],
+      "missing": [],
+      "added": []
+    }
+  },
+  "terminology": {
+    "entries": 1,
+    "abbreviations": 1
+  },
+  "errors": [],
+  "warnings": [],
+  "limitations": [
+    "Literal token equality is intentionally conservative and does not prove semantic equivalence.",
+    "Semantic checks are lexical alarms; negation scope, conditions, causality and back-translation require human/Agent reading.",
+    "Glossary matching has no domain-specific lemmatization and may report inflection or context false positives.",
+    "A pass is not a scientific-validity, grammar-quality, journal-compliance or official-benchmark claim."
+  ]
+}

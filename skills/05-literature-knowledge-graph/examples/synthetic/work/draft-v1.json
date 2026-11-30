@@ -1,0 +1,570 @@
+{
+  "alias_candidates": [
+    {
+      "basis": "explicit_cross_source_identity",
+      "candidate_key": "yieldbench-explicit-same",
+      "decision": "merge",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p01",
+          "quote": "This entirely synthetic paper defines YieldBench as a catalyst-yield scoring task with results reported in arbitrary units.",
+          "source_id": "syn-primary"
+        },
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p01",
+          "quote": "This independent synthetic paper uses the same YieldBench definition as the primary synthetic paper, with yield reported in arbitrary units.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "left_key": "syn-primary:task:yieldbench",
+      "rationale": "The secondary paragraph explicitly states that it uses the same YieldBench definition as the primary paper; both define the same unit.",
+      "right_key": "syn-secondary:task:yieldbench",
+      "survivor_key": "syn-primary:task:yieldbench"
+    },
+    {
+      "basis": "distinct_instance_declaration",
+      "candidate_key": "alpha-samples-conflict",
+      "conflict_type": "distinct_physical_samples",
+      "decision": "conflict",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        },
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "left_key": "syn-primary:sample:alpha1",
+      "rationale": "The secondary text explicitly calls Alpha-2 a different physical sample; distinct identifiers and conditions prohibit identity merging.",
+      "right_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "basis": "shared_name_only",
+      "candidate_key": "solgel-generic-name-only",
+      "decision": "keep_distinct",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        },
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "left_key": "syn-primary:method:solgel",
+      "rationale": "A shared generic method label does not establish the same procedural occurrence or experimental conditions.",
+      "right_key": "syn-secondary:method:solgel"
+    },
+    {
+      "basis": "different_experimental_values",
+      "candidate_key": "measurements-not-pooled",
+      "decision": "keep_distinct",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p03",
+          "quote": "At 200 °C, Alpha-1 produced a yield measurement of 42 arbitrary units on YieldBench.",
+          "source_id": "syn-primary"
+        },
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p03",
+          "quote": "At 300 °C, Alpha-2 produced a yield measurement of 51 arbitrary units on YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "left_key": "syn-primary:measurement:alpha1-yield",
+      "rationale": "The values 42 and 51 belong to different samples and temperatures; they remain separate measurements and are never averaged.",
+      "right_key": "syn-secondary:measurement:alpha2-yield"
+    },
+    {
+      "basis": "different_conditions",
+      "candidate_key": "conditions-not-pooled",
+      "decision": "keep_distinct",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        },
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "left_key": "syn-primary:condition:200c",
+      "rationale": "The 200 °C and 300 °C condition instances are source-specific and must not be merged.",
+      "right_key": "syn-secondary:condition:300c"
+    }
+  ],
+  "case_id": "synthetic-two-independent-papers-v1",
+  "draft_version": "1.0",
+  "edges": [
+    {
+      "conditions": [
+        "200 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:alpha1:prepared",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:method:solgel",
+      "relation_type": "prepared_using",
+      "subject_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "conditions": [
+        "200 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:alpha1:condition",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:condition:200c",
+      "relation_type": "under_condition",
+      "subject_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "conditions": [
+        "200 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:alpha1:task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:task:yieldbench",
+      "relation_type": "uses_task",
+      "subject_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "conditions": [
+        "200 °C",
+        "YieldBench"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:alpha1:measurement",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p03",
+          "quote": "At 200 °C, Alpha-1 produced a yield measurement of 42 arbitrary units on YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:measurement:alpha1-yield",
+      "relation_type": "has_measurement",
+      "subject_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "conditions": [
+        "200 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:measurement:task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p03",
+          "quote": "At 200 °C, Alpha-1 produced a yield measurement of 42 arbitrary units on YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:task:yieldbench",
+      "relation_type": "measures",
+      "subject_key": "syn-primary:measurement:alpha1-yield"
+    },
+    {
+      "conditions": [
+        "200 °C",
+        "YieldBench"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-primary:alpha1:outperforms:beta1",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p04",
+          "quote": "At 200 °C on YieldBench, Alpha-1 outperformed comparator sample Beta-1.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-primary:sample:beta1",
+      "relation_type": "outperforms",
+      "subject_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "conditions": [
+        "300 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-secondary:alpha2:prepared",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-secondary:method:solgel",
+      "relation_type": "prepared_using",
+      "subject_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "conditions": [
+        "300 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-secondary:alpha2:condition",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-secondary:condition:300c",
+      "relation_type": "under_condition",
+      "subject_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "conditions": [
+        "300 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-secondary:alpha2:task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-secondary:task:yieldbench",
+      "relation_type": "uses_task",
+      "subject_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "conditions": [
+        "300 °C",
+        "YieldBench"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-secondary:alpha2:measurement",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p03",
+          "quote": "At 300 °C, Alpha-2 produced a yield measurement of 51 arbitrary units on YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-secondary:measurement:alpha2-yield",
+      "relation_type": "has_measurement",
+      "subject_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "conditions": [
+        "300 °C"
+      ],
+      "direction": "subject_to_object",
+      "edge_key": "syn-secondary:measurement:task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p03",
+          "quote": "At 300 °C, Alpha-2 produced a yield measurement of 51 arbitrary units on YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "evidence_strength": "direct",
+      "modality": "asserted",
+      "object_key": "syn-secondary:task:yieldbench",
+      "relation_type": "measures",
+      "subject_key": "syn-secondary:measurement:alpha2-yield"
+    }
+  ],
+  "nodes": [
+    {
+      "aliases": [],
+      "attributes": {
+        "reported_unit": "arbitrary units"
+      },
+      "canonical_name": "YieldBench",
+      "entity_type": "task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p01",
+          "quote": "This entirely synthetic paper defines YieldBench as a catalyst-yield scoring task with results reported in arbitrary units.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "concept",
+      "node_key": "syn-primary:task:yieldbench"
+    },
+    {
+      "aliases": [],
+      "attributes": {
+        "reported_unit": "arbitrary units"
+      },
+      "canonical_name": "YieldBench",
+      "entity_type": "task",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p01",
+          "quote": "This independent synthetic paper uses the same YieldBench definition as the primary synthetic paper, with yield reported in arbitrary units.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "identity_scope": "concept",
+      "node_key": "syn-secondary:task:yieldbench"
+    },
+    {
+      "aliases": [
+        "A1"
+      ],
+      "attributes": {},
+      "canonical_name": "Alpha-1",
+      "entity_type": "material_sample",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "physical_sample",
+      "instance_key": "primary-alpha-1",
+      "node_key": "syn-primary:sample:alpha1"
+    },
+    {
+      "aliases": [],
+      "attributes": {},
+      "canonical_name": "Beta-1",
+      "entity_type": "material_sample",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p04",
+          "quote": "At 200 °C on YieldBench, Alpha-1 outperformed comparator sample Beta-1.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "physical_sample",
+      "instance_key": "primary-beta-1",
+      "node_key": "syn-primary:sample:beta1"
+    },
+    {
+      "aliases": [
+        "A2"
+      ],
+      "attributes": {},
+      "canonical_name": "Alpha-2",
+      "entity_type": "material_sample",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "identity_scope": "physical_sample",
+      "instance_key": "secondary-alpha-2",
+      "node_key": "syn-secondary:sample:alpha2"
+    },
+    {
+      "aliases": [],
+      "attributes": {},
+      "canonical_name": "sol-gel",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "occurrence",
+      "instance_key": "primary-sol-gel-procedure",
+      "node_key": "syn-primary:method:solgel"
+    },
+    {
+      "aliases": [],
+      "attributes": {},
+      "canonical_name": "sol-gel",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "identity_scope": "occurrence",
+      "instance_key": "secondary-sol-gel-procedure",
+      "node_key": "syn-secondary:method:solgel"
+    },
+    {
+      "aliases": [],
+      "attributes": {
+        "temperature": "200 °C"
+      },
+      "canonical_name": "200 °C",
+      "entity_type": "condition",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p02",
+          "quote": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "condition_instance",
+      "instance_key": "primary-200c",
+      "node_key": "syn-primary:condition:200c"
+    },
+    {
+      "aliases": [],
+      "attributes": {
+        "temperature": "300 °C"
+      },
+      "canonical_name": "300 °C",
+      "entity_type": "condition",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p02",
+          "quote": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "identity_scope": "condition_instance",
+      "instance_key": "secondary-300c",
+      "node_key": "syn-secondary:condition:300c"
+    },
+    {
+      "aliases": [],
+      "attributes": {
+        "condition": "200 °C",
+        "unit": "arbitrary units",
+        "value": 42
+      },
+      "canonical_name": "Alpha-1 yield 42 arbitrary units",
+      "entity_type": "measurement",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-primary.p03",
+          "quote": "At 200 °C, Alpha-1 produced a yield measurement of 42 arbitrary units on YieldBench.",
+          "source_id": "syn-primary"
+        }
+      ],
+      "identity_scope": "measurement",
+      "instance_key": "primary-alpha1-yield-42",
+      "node_key": "syn-primary:measurement:alpha1-yield"
+    },
+    {
+      "aliases": [],
+      "attributes": {
+        "condition": "300 °C",
+        "unit": "arbitrary units",
+        "value": 51
+      },
+      "canonical_name": "Alpha-2 yield 51 arbitrary units",
+      "entity_type": "measurement",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p03",
+          "quote": "At 300 °C, Alpha-2 produced a yield measurement of 51 arbitrary units on YieldBench.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "identity_scope": "measurement",
+      "instance_key": "secondary-alpha2-yield-51",
+      "node_key": "syn-secondary:measurement:alpha2-yield"
+    }
+  ],
+  "synthetic": true,
+  "uncertainty": [
+    {
+      "description": "No direct Alpha-2 versus Alpha-1 comparison is reported; absence is not converted into a contradicts or outperforms edge.",
+      "evidence": [
+        {
+          "locator_type": "JATS_paragraph",
+          "paragraph_id": "syn-secondary.p04",
+          "quote": "No direct comparison between Alpha-2 and Alpha-1 was performed.",
+          "source_id": "syn-secondary"
+        }
+      ],
+      "search_scope": [
+        "syn-primary/syn-primary.p04",
+        "syn-secondary/syn-secondary.p04"
+      ],
+      "type": "not_reported",
+      "uncertainty_id": "u-no-cross-sample-comparison"
+    }
+  ]
+}

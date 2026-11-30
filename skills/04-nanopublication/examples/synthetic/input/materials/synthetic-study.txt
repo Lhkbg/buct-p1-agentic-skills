@@ -1,0 +1,47 @@
+SYNTHETIC S01 — In synthetic mice with condition X, Drug A at 20 mg/day reduced symptom score by 30% versus placebo after 14 days.
+
+SYNTHETIC S02 — Compound B inhibited kinase K in cell-free assays at 25 °C, with an IC50 of 40 nM.
+
+SYNTHETIC S03 — Treatment C did not change survival compared with vehicle in the 8-week synthetic mouse experiment.
+
+SYNTHETIC S04 — Biomarker D was higher in cohort responders than in nonresponders at baseline in synthetic cohort H.
+
+SYNTHETIC S05 — Protein E was detected in hepatocyte nuclei after stimulus F in the synthetic imaging assay.
+
+SYNTHETIC S06 — Variant G was associated with earlier onset in synthetic cohort H (n=120), adjusted for age and sex.
+
+SYNTHETIC S07 — Method I underestimated analyte J by 12% at concentrations below 5 µM in the synthetic calibration experiment.
+
+SYNTHETIC S08 — Dataset K contains 480 labeled microscopy images from 12 synthetic donors.
+
+SYNTHETIC S09 — In the preregistered synthetic analysis, temperature increased from 20 °C to 24 °C over 60 minutes.
+
+SYNTHETIC S10 — L deletion prevented reporter M activation in otherwise wild-type synthetic cells.
+
+SYNTHETIC S11 — Peptide N bound receptor O with a Kd of 7 nM in synthetic surface plasmon resonance assays.
+
+SYNTHETIC S12 — Under hypoxia (1% O2), factor P activated gene Q transcription in synthetic endothelial cells.
+
+SYNTHETIC S13 — Drug A did not bind receptor O at concentrations up to 10 µM in synthetic binding assays.
+
+SYNTHETIC S14 — Cohort R exposed to pollutant S had lower mean forced expiratory volume than the unexposed comparison cohort in the synthetic study.
+
+SYNTHETIC S15 — Outcome assessors were unaware of treatment allocation in synthetic randomized trial T.
+
+SYNTHETIC S16 — Model U outperformed baseline V on held-out synthetic dataset W, with AUROC 0.91 versus 0.82.
+
+SYNTHETIC S17 — Sequence X was similar to sequence Y, with 88% identity across the aligned 300-residue region in the synthetic alignment.
+
+SYNTHETIC S18 — Compound B was not detected above 0.1 ng/mL in plasma collected 24 hours after dosing in the synthetic assay.
+
+SYNTHETIC S19 — pH remained equal to 7.4 throughout the synthetic control incubation.
+
+SYNTHETIC S20 — Marker M was expressed in tissue Z after seven days of differentiation in synthetic organoid cultures.
+
+SYNTHETIC S21a — In synthetic cohort AA under protocol AE, treatment AC increased biomarker AD.
+
+SYNTHETIC S21b — In synthetic cohort AA under protocol AE, biomarker AD is a validated early indicator of clinical response.
+
+SYNTHETIC S22a — Synthetic sample AF matched exclusion criterion AG: visible hemolysis.
+
+SYNTHETIC S22b — Protocol AH excludes visibly hemolyzed samples from pharmacokinetic analysis.

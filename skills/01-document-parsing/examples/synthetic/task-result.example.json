@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "example_only": true,
+  "answer": "1 Introduction",
+  "evidence": [
+    {
+      "source_path": "paper.pdf",
+      "page": 1,
+      "line_id": "p0001-b0001",
+      "bbox": [54.0, 85.538, 114.003, 93.863],
+      "quote": "1 Introduction"
+    }
+  ],
+  "uncertainty": [
+    "SYNTHETIC example values only; read the actual generated document.json and replace the box/line ID if they differ. This is not an official case result."
+  ]
+}

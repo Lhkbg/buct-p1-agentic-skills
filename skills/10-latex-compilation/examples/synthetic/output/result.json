@@ -1,0 +1,32 @@
+{
+  "case_id": "synthetic-latex-build-qa-001",
+  "synthetic": true,
+  "illustrative_only": true,
+  "status": "illustrative_not_run",
+  "manuscript": "Editable LaTeX root and all reachable source files",
+  "build_evidence": "Real bounded-build logs and environment record",
+  "preview": "PDF and first-page PNG when the tools are available",
+  "sources": ["example only: every provided input receives a SHA-256 record"],
+  "uncertainty": ["This is an interface example, not a compiled result or official test."],
+  "change_records": [],
+  "required_artifacts": ["source/project/main.tex", "logs/run_001/build-report.json", "qa_report.json"],
+  "output_contract": {
+    "manuscript": "Editable LaTeX root and all reachable source files",
+    "build_evidence": "Real bounded-build logs and environment record",
+    "preview": "PDF and first-page PNG when the tools are available",
+    "sources": "Provided-input hashes",
+    "uncertainty": "Explicit semantic and runtime limitations",
+    "change_records": "Snapshot differences and optional provenance notes",
+    "required_artifacts": ["source/project/main.tex", "logs/run_001/build-report.json", "qa_report.json"]
+  },
+  "artifacts": [],
+  "example_paths_if_actually_run": {
+    "main_tex": "source/project/main.tex",
+    "build_report": "logs/run_001/build-report.json",
+    "pdf": "preview/main.pdf",
+    "png": "preview/page-1.png"
+  },
+  "qa": {
+    "official_test": false
+  }
+}

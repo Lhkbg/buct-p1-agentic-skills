@@ -1,0 +1,73 @@
+{
+  "schema_version": "structured-reading-notes-v1",
+  "sources": [
+    {
+      "source_id": "src-synthetic",
+      "path": "materials/synthetic-paper.txt",
+      "sha256": "a14c90d11b8bf3889e95a262a12dee0d0149867e2d011601004d1e1ec674c500",
+      "synthetic": true
+    }
+  ],
+  "anchors": [
+    {
+      "anchor_id": "a-intro-question",
+      "source_id": "src-synthetic",
+      "section": "1 Introduction",
+      "paragraph": "p001",
+      "page": 1,
+      "text": "We ask whether the fictional additive MX-1 changes seed germination in darkness. Its effect under this condition has not been established."
+    },
+    {
+      "anchor_id": "a-methods-design",
+      "source_id": "src-synthetic",
+      "section": "2 Methods",
+      "paragraph": "p001",
+      "page": 1,
+      "text": "We used 30 seeds per group at 20 °C for 48 h. Batch A used fresh MX-1; batch B used MX-1 aged for 30 days. Both batches included a no-additive control."
+    },
+    {
+      "anchor_id": "a-results-batch-a",
+      "source_id": "src-synthetic",
+      "section": "3 Results",
+      "paragraph": "p001",
+      "page": 2,
+      "text": "In batch A, germination was 80% with fresh MX-1 and 50% without it."
+    },
+    {
+      "anchor_id": "a-results-batch-b",
+      "source_id": "src-synthetic",
+      "section": "3 Results",
+      "paragraph": "p002",
+      "page": 2,
+      "text": "In batch B, germination was 50% with aged MX-1 and 50% without it."
+    },
+    {
+      "anchor_id": "a-results-author",
+      "source_id": "src-synthetic",
+      "section": "3 Results",
+      "paragraph": "p003",
+      "page": 2,
+      "text": "The authors suggest that MX-1 may promote germination when the additive is fresh."
+    }
+  ],
+  "outline": [
+    {
+      "source_id": "src-synthetic",
+      "section": "1 Introduction",
+      "order": 1,
+      "anchor_ids": ["a-intro-question"]
+    },
+    {
+      "source_id": "src-synthetic",
+      "section": "2 Methods",
+      "order": 2,
+      "anchor_ids": ["a-methods-design"]
+    },
+    {
+      "source_id": "src-synthetic",
+      "section": "3 Results",
+      "order": 3,
+      "anchor_ids": ["a-results-batch-a", "a-results-batch-b", "a-results-author"]
+    }
+  ]
+}

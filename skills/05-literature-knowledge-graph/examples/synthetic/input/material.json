@@ -1,0 +1,7 @@
+{
+  "description": "Synthetic aggregate paragraph index only; it does not create additional papers or evidence sources.",
+  "entries": [
+    {"source_id": "syn-primary", "material_file": "primary-material.json", "paragraph_ids": ["syn-primary.p01", "syn-primary.p02", "syn-primary.p03", "syn-primary.p04"]},
+    {"source_id": "syn-secondary", "material_file": "secondary-material.json", "paragraph_ids": ["syn-secondary.p01", "syn-secondary.p02", "syn-secondary.p03", "syn-secondary.p04", "syn-secondary.p05"]}
+  ]
+}

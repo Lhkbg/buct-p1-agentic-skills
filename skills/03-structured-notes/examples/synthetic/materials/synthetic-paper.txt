@@ -1,0 +1,13 @@
+SYNTHETIC — FICTIONAL INTERFACE MATERIAL ONLY
+This is not a real paper, an official case, or scientific evidence.
+
+1 Introduction
+[pdf_page=1; paragraph=p001] We ask whether the fictional additive MX-1 changes seed germination in darkness. Its effect under this condition has not been established.
+
+2 Methods
+[pdf_page=1; paragraph=p001] We used 30 seeds per group at 20 °C for 48 h. Batch A used fresh MX-1; batch B used MX-1 aged for 30 days. Both batches included a no-additive control.
+
+3 Results
+[pdf_page=2; paragraph=p001] In batch A, germination was 80% with fresh MX-1 and 50% without it.
+[pdf_page=2; paragraph=p002] In batch B, germination was 50% with aged MX-1 and 50% without it.
+[pdf_page=2; paragraph=p003] The authors suggest that MX-1 may promote germination when the additive is fresh.

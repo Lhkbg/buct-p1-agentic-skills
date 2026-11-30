@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "synthetic": true,
+  "official_test": false,
+  "errors": [],
+  "warnings": [],
+  "sources": [
+    {
+      "citation_key": "synth-a-2022",
+      "title": "合成文献甲：单条件路由",
+      "authors": [
+        "甲作者"
+      ],
+      "year": "2022",
+      "venue": "合成期刊",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-a-2022",
+      "metadata_excerpt": "题名：合成文献甲：单条件路由；作者：甲作者；年份：2022；来源：合成期刊。",
+      "verification": {
+        "metadata_source_match": "pass",
+        "online_verification": "not_checked",
+        "detail": "source_excerpt_and_locator_matched"
+      }
+    },
+    {
+      "citation_key": "synth-b-2023",
+      "title": "合成文献乙：多条件路由",
+      "authors": [
+        "乙作者"
+      ],
+      "year": "2023",
+      "venue": "合成会议",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-b-2023",
+      "metadata_excerpt": "题名：合成文献乙：多条件路由；作者：乙作者；年份：2023；来源：合成会议。",
+      "verification": {
+        "metadata_source_match": "pass",
+        "online_verification": "not_checked",
+        "detail": "source_excerpt_and_locator_matched"
+      }
+    }
+  ],
+  "checks": {
+    "citation_keys": 2,
+    "claims": 7,
+    "claim_anchors": 7,
+    "groups": 1,
+    "gaps": 1,
+    "contributions": 2,
+    "anchors": 12,
+    "required_sections": [
+      "background",
+      "related_work",
+      "gap",
+      "contributions"
+    ],
+    "contract_fields_preserved": true
+  },
+  "limits": [
+    "Exact excerpt and locator matching prove textual provenance only; a person/agent must still judge semantic entailment.",
+    "Claim types and strength_supported are author/agent declarations checked for structure, not independent scientific validation.",
+    "Phrase screening is deliberately conservative and can false-positive on legitimate technical usage.",
+    "No online DOI existence or bibliographic database verification is performed."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": "1.0",
+  "synthetic": true,
+  "sources": [
+    {
+      "source_id": "syn-primary",
+      "material_file": "primary-material.json",
+      "title": "Synthetic primary study of YieldBench",
+      "doi": "synthetic-primary-doi-not-a-real-doi",
+      "authors": ["Synthetic Author One", "Synthetic Author Two"],
+      "sha256": "1878f6ba41670338d4ebf5d1a118f490bd65775887d48841a8355f1292dcee34",
+      "license": "CC0-1.0"
+    },
+    {
+      "source_id": "syn-secondary",
+      "material_file": "secondary-material.json",
+      "title": "Synthetic independent secondary catalyst study",
+      "doi": "synthetic-secondary-doi-not-a-real-doi",
+      "authors": ["Synthetic Author Three"],
+      "sha256": "10442a035497b69df535c2866cc53157773a04aebf3d16736889ea21011c69e8",
+      "license": "CC0-1.0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "engine": "litkg-stdlib-query-v1",
+  "semantics": "Exact, deterministic graph matching over graph.json. Every success returns an evidence subgraph and flattened evidence_records. no_results is a valid executed answer, not an engine failure. ambiguous requires a stable node_id and never triggers automatic merging.",
+  "templates": [
+    {
+      "name": "证据邻域 / evidence_neighborhood",
+      "query_type": "evidence_neighborhood",
+      "required_parameters": {"target": "stable node_id, node_key, canonical name, or alias"},
+      "optional_parameters": {"depth": "integer 0..3; default 1"},
+      "example_instance": {"query_id": "q-evidence", "query_type": "evidence_neighborhood", "parameters": {"target": "SOURCE:task:TASK_KEY", "depth": 1}},
+      "returns": "All nodes within the bounded undirected traversal, their directed edges, source_ids, and exact JATS evidence."
+    },
+    {
+      "name": "定向关系与条件 / relation_search",
+      "query_type": "relation_search",
+      "required_parameters": {},
+      "optional_parameters": {"relation_type": "one controlled relation", "subject": "node ID/key/name/alias", "object": "node ID/key/name/alias", "source_id": "independent paper source_id", "condition_contains": "case-insensitive substring of edge conditions"},
+      "example_instance": {"query_id": "q-directed-relation", "query_type": "relation_search", "parameters": {"relation_type": "outperforms", "subject": "SUBJECT_NAME", "object": "OBJECT_NAME", "condition_contains": "CONDITION"}},
+      "empty_instance": {"query_id": "q-empty", "query_type": "relation_search", "parameters": {"relation_type": "contradicts", "subject": "UNREPORTED_SUBJECT"}},
+      "returns": "Only edges satisfying every supplied filter, with both endpoints and evidence; no inferred reverse outperforms edge."
+    },
+    {
+      "name": "跨篇独立证据 / cross_source_evidence",
+      "query_type": "cross_source_evidence",
+      "required_parameters": {"target": "one resolved target node"},
+      "optional_parameters": {"min_sources": "integer >=2; default 2"},
+      "example_instance": {"query_id": "q-cross-source", "query_type": "cross_source_evidence", "parameters": {"target": "MERGED_CONCEPT_NAME", "min_sources": 2}},
+      "returns": "Success only when evidence attached to the target node itself covers at least min_sources distinct paper source_ids. Neighbor evidence does not count. Otherwise returns no_results and found source IDs."
+    }
+  ]
+}

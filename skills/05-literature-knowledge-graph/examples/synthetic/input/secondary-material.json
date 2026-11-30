@@ -1,0 +1,37 @@
+{
+  "source_id": "syn-secondary",
+  "metadata": {
+    "title": "Synthetic independent secondary catalyst study",
+    "doi": "synthetic-secondary-doi-not-a-real-doi",
+    "authors": ["Synthetic Author Three"],
+    "license": "CC0-1.0",
+    "synthetic": true
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "syn-secondary.p01",
+      "section": "Methods",
+      "text": "This independent synthetic paper uses the same YieldBench definition as the primary synthetic paper, with yield reported in arbitrary units."
+    },
+    {
+      "paragraph_id": "syn-secondary.p02",
+      "section": "Methods",
+      "text": "We prepared a different physical sample, Alpha-2 (also A2), by the generic sol-gel method at 300 °C and used YieldBench."
+    },
+    {
+      "paragraph_id": "syn-secondary.p03",
+      "section": "Results",
+      "text": "At 300 °C, Alpha-2 produced a yield measurement of 51 arbitrary units on YieldBench."
+    },
+    {
+      "paragraph_id": "syn-secondary.p04",
+      "section": "Results",
+      "text": "No direct comparison between Alpha-2 and Alpha-1 was performed."
+    },
+    {
+      "paragraph_id": "syn-secondary.p05",
+      "section": "Results",
+      "text": "A separate synthetic validation sample Gamma-2 was assessed with YieldBench at 300 °C."
+    }
+  ]
+}

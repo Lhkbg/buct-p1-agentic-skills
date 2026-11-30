@@ -1,0 +1,176 @@
+{
+  "deliverable": "editable_manuscript_and_synchronized_references",
+  "citation_style": "numeric",
+  "language": "zh-CN",
+  "require_doi": false,
+  "custom_contract_field": "preserved-verbatim",
+  "case_id": "synthetic-reference-cascade-001",
+  "status": "success",
+  "skill_version": "1.0.0",
+  "artifacts": {
+    "manuscript.md": "manuscript.md",
+    "references.md": "references.md",
+    "library.bib": "library.bib",
+    "library.ris": "library.ris",
+    "changes.json": "changes.json",
+    "verification.json": "verification.json",
+    "reference-management-bundle.zip": "reference-management-bundle.zip"
+  },
+  "sources": [
+    {
+      "path": "materials/manuscript.md",
+      "role": "manuscript",
+      "sha256": "fb373d6cee25fb38a91ec034d318c6bfa1e306caa32ddfe70f2eab6e8f6a76aa"
+    },
+    {
+      "path": "materials/library.bib",
+      "role": "library",
+      "sha256": "e82ad66f7d2593b6359c91941feeed720c75ffc91c3f2896ec843f6c5363add7"
+    },
+    {
+      "entry_id": "methodb2022",
+      "doi": "10.1000/synthetic.methodb",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    },
+    {
+      "entry_id": "adaptive2024",
+      "doi": "10.1000/synthetic.published",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    },
+    {
+      "entry_id": "figure2021",
+      "doi": "10.1000/synthetic.figure",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    }
+  ],
+  "uncertainty": [
+    {
+      "code": "merged_field_conflict",
+      "entry_id": "adaptive2024",
+      "field": "year",
+      "kept": "2024",
+      "removed": "2023"
+    },
+    {
+      "code": "uncited_library_entry",
+      "entry_id": "review2020"
+    },
+    {
+      "code": "uncited_library_entry",
+      "entry_id": "conference2024"
+    },
+    {
+      "code": "input_diagnostic",
+      "detail": "Reference [5] disambiguated equal titles by library order"
+    }
+  ],
+  "change_records": [
+    {
+      "action": "dedup_merge",
+      "candidate_id": "D0001",
+      "keep": "adaptive2024",
+      "remove": "preprint2023",
+      "signals": [
+        "exact_arxiv_id",
+        "exact_normalized_title",
+        "author_overlap_1.000"
+      ],
+      "conflicts": [
+        "year_differs:2024vs2023"
+      ],
+      "reason": "合成记录具有相同 arXiv ID 与规范化题名，指定保留正式版"
+    },
+    {
+      "action": "dedup_reject",
+      "candidate_id": "D0002",
+      "left": "adaptive2024",
+      "right": "conference2024",
+      "reason": "DOI、页码与出版类型均不同，会议扩展研究不得并入期刊记录"
+    },
+    {
+      "action": "dedup_reject",
+      "candidate_id": "D0003",
+      "left": "preprint2023",
+      "right": "conference2024",
+      "reason": "年份和出版类型不同，会议扩展版不是该预印本的同一记录"
+    },
+    {
+      "action": "citation_insert",
+      "claim_id": "C0001",
+      "entry_ids": [
+        "adaptive2024"
+      ],
+      "before": "方法甲在小样本上更稳定。",
+      "rationale": "合成正式版条目的题名直接对应方法甲的稳定性论断；此处仅演示流程",
+      "evidence": {
+        "source_entry": "adaptive2024",
+        "locator": "title",
+        "quote": "Adaptive Sampling for Stable Scientific Models"
+      },
+      "position": "before_punctuation",
+      "block_id": "B0003",
+      "after_fragment": "方法甲在小样本上更稳定[@adaptive2024]。"
+    },
+    {
+      "action": "citation_delete",
+      "claim_id": "C0002",
+      "before": "[1]",
+      "retained_numbers": [],
+      "reason": "合成综述只作背景，任务明确要求删除此句引文",
+      "requested_number": 1,
+      "requested_entry_id": null,
+      "block_id": "B0005",
+      "after_fragment": "已有综述支持这一判断。"
+    },
+    {
+      "action": "block_move",
+      "block_id": "B0007",
+      "before_block_id": "B0003",
+      "after_block_id": null,
+      "reason": "按合成任务调换方法段落以验证全局连锁改号"
+    },
+    {
+      "action": "renumber_and_synchronize",
+      "first_appearance_order": [
+        "methodb2022",
+        "adaptive2024",
+        "figure2021"
+      ],
+      "entry_number_map": {
+        "methodb2022": 1,
+        "adaptive2024": 2,
+        "figure2021": 3
+      },
+      "old_to_new_number_map": {
+        "2": 1,
+        "3": 3,
+        "4": 2,
+        "5": 2
+      },
+      "reference_count": 3,
+      "citation_style": "bracket",
+      "reference_format": "gbt7714"
+    }
+  ],
+  "counts": {
+    "input_entries": 6,
+    "output_entries": 3,
+    "claims": 5,
+    "citation_insertions": 1,
+    "citation_deletions": 1,
+    "block_moves": 1,
+    "dedup_merges": 1
+  },
+  "output_contract": {
+    "deliverable": "editable_manuscript_and_synchronized_references",
+    "citation_style": "numeric",
+    "language": "zh-CN",
+    "require_doi": false,
+    "custom_contract_field": "preserved-verbatim"
+  },
+  "semantic_support": "Only explicit insertion decisions carry agent-supplied rationale; lexical candidates are not verification.",
+  "example": "SYNTHETIC_DEMONSTRATION_NOT_OFFICIAL_TEST"
+}

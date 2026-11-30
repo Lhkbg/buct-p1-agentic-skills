@@ -1,0 +1,92 @@
+[
+  {
+    "sequence": 1,
+    "action": "read_inputs",
+    "case_id": "synthetic-methods-001",
+    "task_sha256": "sha256:798c9d40a770faf1bce007610181a5ffc05ff83bee30bcd5c92b2a99f711fc8f",
+    "materials": [
+      {
+        "source_path": "materials/baseline.md",
+        "sha256": "sha256:0ebe93485f2b27aefe16d8a43ea1ffc85022543c9512d3612ccb254edac3f71f"
+      },
+      {
+        "source_path": "materials/config.yaml",
+        "sha256": "sha256:a949ba1c3bedb128752cb137a95afac72da22d336c3da5e05d71907b577eb6ef"
+      },
+      {
+        "source_path": "materials/dataset.md",
+        "sha256": "sha256:5517b0851b5d0366a32ddf485825a064fc4d5661711b59421e3bb17af34b26b3"
+      },
+      {
+        "source_path": "materials/environment.txt",
+        "sha256": "sha256:5677602159acef6f69d6530ca7c63b567d3411224444200c0c6922e63b9b2a1a"
+      },
+      {
+        "source_path": "materials/test.log",
+        "sha256": "sha256:82273f4f69197adcd4ea8f5231b99904705710bc15b086000e4346e18d97fd26"
+      },
+      {
+        "source_path": "materials/train.log",
+        "sha256": "sha256:cc6639703a0468e5185792591b33ddf539e56b51b8bff7dd4b2d07bdf3949e8c"
+      },
+      {
+        "source_path": "materials/train.py",
+        "sha256": "sha256:50a2c3f36885b438b9ff93668245d26608a62ceaefcd726c47ab814e40be1061"
+      }
+    ]
+  },
+  {
+    "sequence": 2,
+    "action": "read_agent_methods_plan",
+    "path": "methods_plan.json",
+    "sha256": "sha256:730eab960588ba6b3de7d5fb4dfcdbf2df5406cf69aadd2070c5204b91055376"
+  },
+  {
+    "sequence": 3,
+    "action": "read_agent_manuscript",
+    "path": "manuscript.md",
+    "sha256": "sha256:de9117d4f3570ba073466e080e398ddee003014e88d011f153a4e2195ffed7fa"
+  },
+  {
+    "sequence": 4,
+    "action": "create_editable_artifact",
+    "path": "methods.md",
+    "sha256": "sha256:de9117d4f3570ba073466e080e398ddee003014e88d011f153a4e2195ffed7fa",
+    "origin": "agent_draft"
+  },
+  {
+    "sequence": 5,
+    "action": "create_editable_artifact",
+    "path": "parameter_table.md",
+    "sha256": "sha256:ffa8d9afae92d920cd312080c9e347f8e81fcfa435cdaba923a355201788dabf",
+    "origin": "agent_methods_plan"
+  },
+  {
+    "sequence": 6,
+    "action": "create_editable_artifact",
+    "path": "reproducibility.md",
+    "sha256": "sha256:6b71b73a5fcaae97bdae10280889ce18afeafcd4d6a2e6062d296c2be5547c69",
+    "origin": "agent_methods_plan"
+  },
+  {
+    "sequence": 7,
+    "action": "create_editable_artifact",
+    "path": "author_questions.md",
+    "sha256": "sha256:dfbf4094c68dc5f574248c405355f7b3075a99d471a1887c7b67b78aec1d2ff9",
+    "origin": "agent_methods_plan"
+  },
+  {
+    "sequence": 8,
+    "action": "create_editable_artifact",
+    "path": "evidence_index.md",
+    "sha256": "sha256:f6a51e78406e309da7bc24c932f12f7e083a7876b774d47157193c6c6ea10bac",
+    "origin": "agent_methods_plan"
+  },
+  {
+    "sequence": 9,
+    "action": "independent_deterministic_qa",
+    "status": "pass",
+    "errors": 0,
+    "open_questions": 0
+  }
+]

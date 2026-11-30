@@ -1,0 +1,25 @@
+{
+  "case_id": "synthetic-intro-related-001",
+  "synthetic": true,
+  "materials": [
+    "materials/literature.md",
+    "materials/own-paper.md"
+  ],
+  "output_contract": {
+    "deliverable_filename": "manuscript.md",
+    "required_sections": ["background", "related_work", "gap", "contributions"],
+    "required_artifacts": [
+      "manuscript.md",
+      "references.md",
+      "evidence_matrix.md",
+      "related_work_groups.md",
+      "gap_chains.md",
+      "contribution_alignment.md",
+      "result.json",
+      "qa_report.json"
+    ],
+    "citation_style": "pandoc",
+    "audience": "synthetic_reviewers",
+    "custom_contract_field": "preserved-verbatim"
+  }
+}

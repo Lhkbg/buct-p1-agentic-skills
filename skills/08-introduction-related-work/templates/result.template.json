@@ -1,0 +1,11 @@
+{
+  "case_id": "from-input",
+  "status": "success | partial | failed",
+  "artifacts": {},
+  "sources": [],
+  "uncertainty": [],
+  "change_records": [],
+  "qa": {},
+  "counts": {},
+  "output_contract": {}
+}

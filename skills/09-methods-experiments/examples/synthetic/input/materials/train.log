@@ -1,0 +1,4 @@
+phase=training hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3
+step=S-LOAD input=config.yaml and synthtab.csv operation=read_config_and_validate_columns output=validated_table decision=continue_if_required_columns_exist_otherwise_stop
+phase=validation hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3
+step=S-TRAIN input=preprocessed_training_features operation=fit_logistic_regression output=trained_model decision=select_checkpoint_by_validation_macro_f1

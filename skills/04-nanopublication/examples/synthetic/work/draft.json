@@ -1,0 +1,1096 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "a-01",
+      "causal": false,
+      "conditions": [
+        "synthetic mice with condition X",
+        "after 14 days"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para001",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 1,
+          "position": {},
+          "quote": "In synthetic mice with condition X, Drug A at 20 mg/day reduced symptom score by 30% versus placebo after 14 days.",
+          "quote_end": 130,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "symptom score",
+      "predicate": "reduces",
+      "qualifiers": [
+        "30% versus placebo"
+      ],
+      "relation_label": null,
+      "statement": "In synthetic mice with condition X, Drug A at 20 mg/day reduced symptom score by 30% versus placebo after 14 days.",
+      "subject": "Drug A at 20 mg/day",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-02",
+      "causal": true,
+      "conditions": [
+        "cell-free assays at 25 °C"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para002",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers",
+            "causal"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 2,
+          "position": {},
+          "quote": "Compound B inhibited kinase K in cell-free assays at 25 °C, with an IC50 of 40 nM.",
+          "quote_end": 98,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "kinase K",
+      "predicate": "inhibits",
+      "qualifiers": [
+        "IC50 40 nM"
+      ],
+      "relation_label": null,
+      "statement": "Compound B inhibited kinase K in cell-free assays at 25 °C, with an IC50 of 40 nM.",
+      "subject": "Compound B",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-03",
+      "causal": false,
+      "conditions": [
+        "8-week synthetic mouse experiment"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para003",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "negation"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 3,
+          "position": {},
+          "quote": "Treatment C did not change survival compared with vehicle in the 8-week synthetic mouse experiment.",
+          "quote_end": 115,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": true,
+      "object": "survival with vehicle",
+      "predicate": "not_different_from",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Treatment C did not change survival compared with vehicle in the 8-week synthetic mouse experiment.",
+      "subject": "survival with Treatment C",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-04",
+      "causal": false,
+      "conditions": [
+        "baseline in synthetic cohort H"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para004",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 4,
+          "position": {},
+          "quote": "Biomarker D was higher in cohort responders than in nonresponders at baseline in synthetic cohort H.",
+          "quote_end": 116,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "Biomarker D in nonresponders",
+      "predicate": "greater_than",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Biomarker D was higher in cohort responders than in nonresponders at baseline in synthetic cohort H.",
+      "subject": "Biomarker D in responders",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-05",
+      "causal": false,
+      "conditions": [
+        "after stimulus F",
+        "synthetic imaging assay"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para005",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 5,
+          "position": {},
+          "quote": "Protein E was detected in hepatocyte nuclei after stimulus F in the synthetic imaging assay.",
+          "quote_end": 108,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "hepatocyte nuclei",
+      "predicate": "located_in",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Protein E was detected in hepatocyte nuclei after stimulus F in the synthetic imaging assay.",
+      "subject": "Protein E",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-06",
+      "causal": false,
+      "conditions": [
+        "synthetic cohort H (n=120)"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para006",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 6,
+          "position": {},
+          "quote": "Variant G was associated with earlier onset in synthetic cohort H (n=120), adjusted for age and sex.",
+          "quote_end": 116,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "earlier onset",
+      "predicate": "associated_with",
+      "qualifiers": [
+        "adjusted for age and sex"
+      ],
+      "relation_label": null,
+      "statement": "Variant G was associated with earlier onset in synthetic cohort H (n=120), adjusted for age and sex.",
+      "subject": "Variant G",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-07",
+      "causal": false,
+      "conditions": [
+        "concentrations below 5 µM",
+        "synthetic calibration experiment"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para007",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 7,
+          "position": {},
+          "quote": "Method I underestimated analyte J by 12% at concentrations below 5 µM in the synthetic calibration experiment.",
+          "quote_end": 126,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "12% underestimation",
+      "predicate": "measured_value",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Method I underestimated analyte J by 12% at concentrations below 5 µM in the synthetic calibration experiment.",
+      "subject": "Method I estimate of analyte J",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-08",
+      "causal": false,
+      "conditions": [],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para008",
+          "covers": [
+            "subject",
+            "predicate",
+            "object"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 8,
+          "position": {},
+          "quote": "Dataset K contains 480 labeled microscopy images from 12 synthetic donors.",
+          "quote_end": 90,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "Dataset K",
+      "predicate": "part_of",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Dataset K contains 480 labeled microscopy images from 12 synthetic donors.",
+      "subject": "480 labeled microscopy images from 12 synthetic donors",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-09",
+      "causal": false,
+      "conditions": [
+        "preregistered synthetic analysis"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para009",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 9,
+          "position": {},
+          "quote": "In the preregistered synthetic analysis, temperature increased from 20 °C to 24 °C over 60 minutes.",
+          "quote_end": 115,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "24 °C from 20 °C",
+      "predicate": "increases",
+      "qualifiers": [
+        "over 60 minutes"
+      ],
+      "relation_label": null,
+      "statement": "In the preregistered synthetic analysis, temperature increased from 20 °C to 24 °C over 60 minutes.",
+      "subject": "temperature",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-10",
+      "causal": true,
+      "conditions": [
+        "otherwise wild-type synthetic cells"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para010",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "causal"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 10,
+          "position": {},
+          "quote": "L deletion prevented reporter M activation in otherwise wild-type synthetic cells.",
+          "quote_end": 98,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "reporter M activation",
+      "predicate": "prevents",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "L deletion prevented reporter M activation in otherwise wild-type synthetic cells.",
+      "subject": "L deletion",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-11",
+      "causal": false,
+      "conditions": [
+        "synthetic surface plasmon resonance assays"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para011",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 11,
+          "position": {},
+          "quote": "Peptide N bound receptor O with a Kd of 7 nM in synthetic surface plasmon resonance assays.",
+          "quote_end": 107,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "receptor O",
+      "predicate": "binds_to",
+      "qualifiers": [
+        "Kd 7 nM"
+      ],
+      "relation_label": null,
+      "statement": "Peptide N bound receptor O with a Kd of 7 nM in synthetic surface plasmon resonance assays.",
+      "subject": "Peptide N",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-12",
+      "causal": true,
+      "conditions": [
+        "hypoxia (1% O2)",
+        "synthetic endothelial cells"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para012",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "causal"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 12,
+          "position": {},
+          "quote": "Under hypoxia (1% O2), factor P activated gene Q transcription in synthetic endothelial cells.",
+          "quote_end": 110,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "gene Q transcription",
+      "predicate": "activates",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Under hypoxia (1% O2), factor P activated gene Q transcription in synthetic endothelial cells.",
+      "subject": "factor P",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-13",
+      "causal": false,
+      "conditions": [
+        "concentrations up to 10 µM",
+        "synthetic binding assays"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para013",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "negation"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 13,
+          "position": {},
+          "quote": "Drug A did not bind receptor O at concentrations up to 10 µM in synthetic binding assays.",
+          "quote_end": 105,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": true,
+      "object": "receptor O",
+      "predicate": "other",
+      "qualifiers": [],
+      "relation_label": "does_not_bind",
+      "statement": "Drug A did not bind receptor O at concentrations up to 10 µM in synthetic binding assays.",
+      "subject": "Drug A",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-14",
+      "causal": false,
+      "conditions": [
+        "synthetic study"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para014",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 14,
+          "position": {},
+          "quote": "Cohort R exposed to pollutant S had lower mean forced expiratory volume than the unexposed comparison cohort in the synthetic study.",
+          "quote_end": 148,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "mean forced expiratory volume in unexposed comparison cohort",
+      "predicate": "less_than",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Cohort R exposed to pollutant S had lower mean forced expiratory volume than the unexposed comparison cohort in the synthetic study.",
+      "subject": "mean forced expiratory volume in pollutant-S-exposed cohort R",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-15",
+      "causal": false,
+      "conditions": [],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para015",
+          "covers": [
+            "subject",
+            "predicate",
+            "object"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 15,
+          "position": {},
+          "quote": "Outcome assessors were unaware of treatment allocation in synthetic randomized trial T.",
+          "quote_end": 103,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "blinding to treatment allocation",
+      "predicate": "has_property",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Outcome assessors were unaware of treatment allocation in synthetic randomized trial T.",
+      "subject": "outcome assessors in synthetic randomized trial T",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-16",
+      "causal": false,
+      "conditions": [
+        "held-out synthetic dataset W"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para016",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 16,
+          "position": {},
+          "quote": "Model U outperformed baseline V on held-out synthetic dataset W, with AUROC 0.91 versus 0.82.",
+          "quote_end": 109,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "baseline V",
+      "predicate": "outperforms",
+      "qualifiers": [
+        "AUROC 0.91 versus 0.82"
+      ],
+      "relation_label": null,
+      "statement": "Model U outperformed baseline V on held-out synthetic dataset W, with AUROC 0.91 versus 0.82.",
+      "subject": "Model U",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-17",
+      "causal": false,
+      "conditions": [
+        "aligned 300-residue region in the synthetic alignment"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para017",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 17,
+          "position": {},
+          "quote": "Sequence X was similar to sequence Y, with 88% identity across the aligned 300-residue region in the synthetic alignment.",
+          "quote_end": 137,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "Sequence Y",
+      "predicate": "similar_to",
+      "qualifiers": [
+        "88% identity"
+      ],
+      "relation_label": null,
+      "statement": "Sequence X was similar to sequence Y, with 88% identity across the aligned 300-residue region in the synthetic alignment.",
+      "subject": "Sequence X",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-18",
+      "causal": false,
+      "conditions": [
+        "24 hours after dosing",
+        "synthetic assay"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para018",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions",
+            "negation"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 18,
+          "position": {},
+          "quote": "Compound B was not detected above 0.1 ng/mL in plasma collected 24 hours after dosing in the synthetic assay.",
+          "quote_end": 125,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": true,
+      "object": "detection above 0.1 ng/mL in plasma",
+      "predicate": "other",
+      "qualifiers": [],
+      "relation_label": "not_detected_above_detection_limit",
+      "statement": "Compound B was not detected above 0.1 ng/mL in plasma collected 24 hours after dosing in the synthetic assay.",
+      "subject": "Compound B",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-19",
+      "causal": false,
+      "conditions": [
+        "throughout the synthetic control incubation"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para019",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 19,
+          "position": {},
+          "quote": "pH remained equal to 7.4 throughout the synthetic control incubation.",
+          "quote_end": 85,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "7.4",
+      "predicate": "equal_to",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "pH remained equal to 7.4 throughout the synthetic control incubation.",
+      "subject": "pH",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-20",
+      "causal": false,
+      "conditions": [
+        "after seven days of differentiation",
+        "synthetic organoid cultures"
+      ],
+      "confidence": {
+        "basis": "Explicit exact-span synthetic wording; this rating concerns textual support, not real-world truth.",
+        "level": "high"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para020",
+          "covers": [
+            "subject",
+            "predicate",
+            "object",
+            "conditions"
+          ],
+          "minimal_rationale": "This single synthetic sentence is the shortest supplied span that retains the stated scientific roles and all attached limits; the SYNTHETIC label prefix is excluded.",
+          "page": 1,
+          "paragraph": 20,
+          "position": {},
+          "quote": "Marker M was expressed in tissue Z after seven days of differentiation in synthetic organoid cultures.",
+          "quote_end": 118,
+          "quote_start": 16,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The exact sentence directly states this single relation and its recorded conditions/qualifiers; no surrounding paragraph is needed.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "tissue Z",
+      "predicate": "expressed_in",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Marker M was expressed in tissue Z after seven days of differentiation in synthetic organoid cultures.",
+      "subject": "Marker M",
+      "support_type": "direct",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-21",
+      "causal": false,
+      "conditions": [
+        "synthetic cohort AA under protocol AE"
+      ],
+      "confidence": {
+        "basis": "Two explicit synthetic premises support only the stated cautious interpretation; downstream evidence is absent.",
+        "level": "low"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para021",
+          "covers": [
+            "subject",
+            "premises",
+            "conditions"
+          ],
+          "minimal_rationale": "This premise sentence alone is retained; no unrelated synthetic result is included.",
+          "page": 1,
+          "paragraph": 21,
+          "position": {},
+          "quote": "In synthetic cohort AA under protocol AE, treatment AC increased biomarker AD.",
+          "quote_end": 95,
+          "quote_start": 17,
+          "source_id": "src-001"
+        },
+        {
+          "anchor_id": "src-001-p001-para022",
+          "covers": [
+            "object",
+            "premises",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This premise sentence alone is retained; no unrelated synthetic result is included.",
+          "page": 1,
+          "paragraph": 22,
+          "position": {},
+          "quote": "In synthetic cohort AA under protocol AE, biomarker AD is a validated early indicator of clinical response.",
+          "quote_end": 124,
+          "quote_start": 17,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The supplied sentences establish the separate premises; neither alone states the inferred relation, which is explicitly marked as inference.",
+      "inference_rationale": "S21a links treatment AC to increased biomarker AD; S21b links that biomarker to early clinical response. The transitive biomarker-mediated expectation is a reader inference, not a directly reported clinical outcome.",
+      "negated": false,
+      "object": "early clinical response through biomarker AD",
+      "predicate": "improves",
+      "qualifiers": [
+        "expected biomarker-mediated interpretation, not demonstrated clinical benefit"
+      ],
+      "relation_label": null,
+      "statement": "Under protocol AE in synthetic cohort AA, treatment AC is expected to improve early clinical response through biomarker AD.",
+      "subject": "treatment AC",
+      "support_type": "indirect_inference",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-22",
+      "causal": false,
+      "conditions": [
+        "protocol AH"
+      ],
+      "confidence": {
+        "basis": "Two explicit synthetic premises support only the stated cautious interpretation; downstream evidence is absent.",
+        "level": "low"
+      },
+      "evidence": [
+        {
+          "anchor_id": "src-001-p001-para023",
+          "covers": [
+            "subject",
+            "premises"
+          ],
+          "minimal_rationale": "This premise sentence alone is retained; no unrelated synthetic result is included.",
+          "page": 1,
+          "paragraph": 23,
+          "position": {},
+          "quote": "Synthetic sample AF matched exclusion criterion AG: visible hemolysis.",
+          "quote_end": 87,
+          "quote_start": 17,
+          "source_id": "src-001"
+        },
+        {
+          "anchor_id": "src-001-p001-para024",
+          "covers": [
+            "object",
+            "premises",
+            "conditions",
+            "qualifiers"
+          ],
+          "minimal_rationale": "This premise sentence alone is retained; no unrelated synthetic result is included.",
+          "page": 1,
+          "paragraph": 24,
+          "position": {},
+          "quote": "Protocol AH excludes visibly hemolyzed samples from pharmacokinetic analysis.",
+          "quote_end": 94,
+          "quote_start": 17,
+          "source_id": "src-001"
+        }
+      ],
+      "evidence_sufficiency": "The supplied sentences establish the separate premises; neither alone states the inferred relation, which is explicitly marked as inference.",
+      "inference_rationale": "S22a establishes visible hemolysis in sample AF; S22b states the protocol exclusion. Applying that rule to AF is an indirect inference, not a new measurement.",
+      "negated": false,
+      "object": "pharmacokinetic analysis",
+      "predicate": "other",
+      "qualifiers": [
+        "protocol-based recommendation inferred from matched exclusion criterion"
+      ],
+      "relation_label": "should_be_excluded_from",
+      "statement": "Under protocol AH, synthetic sample AF should be excluded from pharmacokinetic analysis because it is visibly hemolyzed.",
+      "subject": "synthetic sample AF",
+      "support_type": "indirect_inference",
+      "unassessed_reason": null,
+      "uncertainty_ids": []
+    },
+    {
+      "assertion_id": "a-23",
+      "causal": false,
+      "conditions": [],
+      "confidence": {
+        "basis": "The requested relation is absent from the supplied synthetic material; absence is not a negative finding.",
+        "level": "unassessed"
+      },
+      "evidence": [],
+      "evidence_sufficiency": "No supplied span supports the candidate relation; the search scope and non-report are recorded instead of attaching indirect text as false support.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "renal clearance",
+      "predicate": "improves",
+      "qualifiers": [],
+      "relation_label": null,
+      "statement": "Whether Drug A improves renal clearance is not reported in the supplied synthetic material.",
+      "subject": "Drug A",
+      "support_type": "unsupported",
+      "unassessed_reason": "not_reported",
+      "uncertainty_ids": [
+        "unc-23"
+      ]
+    },
+    {
+      "assertion_id": "a-24",
+      "causal": false,
+      "conditions": [],
+      "confidence": {
+        "basis": "The requested relation is absent from the supplied synthetic material; absence is not a negative finding.",
+        "level": "unassessed"
+      },
+      "evidence": [],
+      "evidence_sufficiency": "No supplied span supports the candidate relation; the search scope and non-report are recorded instead of attaching indirect text as false support.",
+      "inference_rationale": "",
+      "negated": false,
+      "object": "symptom-score dose–response relationship",
+      "predicate": "other",
+      "qualifiers": [],
+      "relation_label": "dose_response_of",
+      "statement": "A dose–response relationship for Drug A above 20 mg/day is not reported in the supplied synthetic material.",
+      "subject": "Drug A doses above 20 mg/day",
+      "support_type": "unsupported",
+      "unassessed_reason": "insufficient_evidence",
+      "uncertainty_ids": [
+        "unc-24"
+      ]
+    }
+  ],
+  "case_id": "synthetic-nanopub-001",
+  "change_records": [
+    {
+      "action": "split_atomic_assertions",
+      "change_id": "chg-synthetic-split",
+      "detail": "Each statement carries one directed scientific relation with conditions, qualifiers, polarity and causality retained.",
+      "target": "a-01 through a-20"
+    },
+    {
+      "action": "separate_inference",
+      "change_id": "chg-synthetic-inference",
+      "detail": "Premises remain direct quotes; inferred relations and their cautious rationale are separated.",
+      "target": "a-21,a-22"
+    },
+    {
+      "action": "retain_unsupported",
+      "change_id": "chg-synthetic-unreported",
+      "detail": "No unrelated quote was promoted to evidence for unreported renal clearance or higher-dose response.",
+      "target": "a-23,a-24"
+    }
+  ],
+  "contract_values": {
+    "answer": "Twenty direct synthetic assertions are evidence-bound. S21 and S22 remain low-confidence indirect inferences. Renal clearance and dose–response above 20 mg/day are not reported; these absences are not negative scientific findings.",
+    "reviewer_note": "SYNTHETIC example only; not an official result",
+    "task_coverage": "24 requested items: 20 direct, 2 indirect inference, 2 explicitly unsupported; all original contract keys retained."
+  },
+  "requested_status": "success",
+  "schema_version": "1.0.0",
+  "task_response": {
+    "answer": "Twenty direct synthetic assertions are evidence-bound. S21 and S22 remain low-confidence indirect inferences. Renal clearance and dose–response above 20 mg/day are not reported; these absences are not negative scientific findings.",
+    "scope_notes": [
+      "Only supplied SYNTHETIC material was read.",
+      "No external metadata, publication identifier, or biological identifier was added."
+    ]
+  },
+  "uncertainty": [
+    {
+      "assertion_ids": [
+        "a-23"
+      ],
+      "description": "Renal clearance is not reported; no inference is made from symptom scores or binding results.",
+      "resolution": "open",
+      "search_scope": "All 24 paragraphs of synthetic-study.txt, especially S01, S13, and S18.",
+      "type": "not_reported",
+      "uncertainty_id": "unc-23"
+    },
+    {
+      "assertion_ids": [
+        "a-24"
+      ],
+      "description": "Only 20 mg/day is specified; that single dose cannot establish a dose–response above 20 mg/day.",
+      "resolution": "open",
+      "search_scope": "All 24 paragraphs of synthetic-study.txt; S01 supplies one dose only.",
+      "type": "unsupported",
+      "uncertainty_id": "unc-24"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "replace-at-runtime",
+  "task": "Polish the supplied text for the stated audience with minimal edits.",
+  "audience": "general academic readers",
+  "genre": "journal article",
+  "language": "en",
+  "edit_strength": "light",
+  "materials": [
+    {"path": "materials/source.md", "role": "original_text"},
+    {"path": "materials/glossary.json", "role": "terminology"}
+  ],
+  "output_contract": {
+    "primary_output": {"path": "polished.md", "media_type": "text/markdown"},
+    "change_records": {"path": "changes.json", "readable_path": "changes.md"},
+    "required_fields": ["case_id", "status", "sources", "uncertainty", "change_records"]
+  }
+}

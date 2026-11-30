@@ -1,0 +1,31 @@
+{
+  "document_id": "synthetic-document",
+  "synthetic": true,
+  "segments": [
+    {
+      "id": "s001",
+      "translation": "氢键水凝胶的界面流变学",
+      "translation_basis": ["Apply the three locked terminology entries; SYNTHETIC example."]
+    },
+    {
+      "id": "s002",
+      "translation": "该水凝胶在 25 °C 下并未失效，尽管储能模量可能降低 12.5%。其响应遵循 $G' = G_0(1 + \\omega^2)$ [1]。",
+      "translation_basis": ["Preserve did-not, although, and may; retain numeric literals, formula, and citation verbatim."]
+    },
+    {
+      "id": "s003",
+      "translation": "仅样品 A 在 pH 7.0 下保持稳定；样品 B 和 C 分别释放 0.30 mg 和 0.45 mg 染料 (Smith et al., 2020)。",
+      "translation_basis": ["Join the two stated cross-page fragments; preserve Only and respectively."]
+    },
+    {
+      "id": "s004",
+      "translation": "图 2：对照水凝胶在 25 °C 下无染料释放。",
+      "translation_basis": ["Preserve figure number, negation, temperature, and locked hydrogel term."]
+    },
+    {
+      "id": "s005",
+      "translation": "拟合值为 $E=mc^2$ [2]。",
+      "translation_basis": ["Restore the two protected placeholders to their exact raw formula and citation before final QA."]
+    }
+  ]
+}

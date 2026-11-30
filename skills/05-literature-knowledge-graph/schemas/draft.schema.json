@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:local:litkg:draft.schema.json",
+  "title": "Agent-authored evidence-bound literature graph draft",
+  "type": "object",
+  "required": ["draft_version", "case_id", "nodes", "edges", "alias_candidates", "uncertainty"],
+  "properties": {
+    "draft_version": {"type": "string"},
+    "case_id": {"type": "string", "minLength": 1},
+    "synthetic": {"type": "boolean"},
+    "nodes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/node"}},
+    "edges": {"type": "array", "items": {"$ref": "#/$defs/edge"}},
+    "alias_candidates": {"type": "array", "items": {"$ref": "#/$defs/candidate"}},
+    "uncertainty": {"type": "array", "items": {"$ref": "#/$defs/uncertainty"}}
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["source_id", "paragraph_id", "quote", "locator_type"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "paragraph_id": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1, "maxLength": 600},
+        "locator_type": {"const": "JATS_paragraph"},
+        "evidence_role": {"enum": ["supports", "contradicts", "context"]}
+      }
+    },
+    "evidenceList": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}},
+    "node": {
+      "type": "object",
+      "required": ["node_key", "canonical_name", "entity_type", "identity_scope", "aliases", "attributes", "evidence"],
+      "properties": {
+        "node_key": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,179}$"},
+        "canonical_name": {"type": "string", "minLength": 1},
+        "entity_type": {"enum": ["researcher", "material", "material_sample", "method", "task", "metric", "conclusion", "model", "model_instance", "dataset", "dataset_version", "condition", "measurement", "other"]},
+        "identity_scope": {"enum": ["concept", "physical_sample", "model_instance", "dataset_version", "condition_instance", "measurement", "occurrence", "person", "other"]},
+        "instance_key": {"type": "string", "minLength": 1},
+        "aliases": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "attributes": {"type": "object"},
+        "evidence": {"$ref": "#/$defs/evidenceList"},
+        "source_contexts": {"type": "array"},
+        "merged_from": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": ["edge_key", "subject_key", "relation_type", "object_key", "direction", "conditions", "evidence_strength", "modality", "evidence"],
+      "properties": {
+        "edge_key": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,179}$"},
+        "subject_key": {"type": "string"},
+        "relation_type": {"enum": ["prepared_using", "under_condition", "uses_task", "has_measurement", "measures", "outperforms", "compares", "supports", "contradicts", "derived_from", "part_of", "reports"]},
+        "object_key": {"type": "string"},
+        "direction": {"const": "subject_to_object"},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "evidence_strength": {"enum": ["direct", "direct_limited", "indirect_inference", "conflicting"]},
+        "modality": {"enum": ["asserted", "hedged", "speculative", "negated"]},
+        "inference_rationale": {"type": "string"},
+        "evidence": {"$ref": "#/$defs/evidenceList"}
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "required": ["candidate_key", "left_key", "right_key", "decision", "basis", "rationale", "evidence"],
+      "properties": {
+        "candidate_key": {"type": "string"},
+        "left_key": {"type": "string"},
+        "right_key": {"type": "string"},
+        "decision": {"enum": ["merge", "keep_distinct", "conflict", "pending"]},
+        "basis": {"type": "string", "minLength": 1},
+        "survivor_key": {"type": "string"},
+        "rationale": {"type": "string", "minLength": 1},
+        "conflict_type": {"type": "string"},
+        "evidence": {"$ref": "#/$defs/evidenceList"}
+      },
+      "allOf": [
+        {"if": {"properties": {"decision": {"const": "merge"}}}, "then": {"required": ["survivor_key"], "properties": {"basis": {"enum": ["explicit_cross_source_identity", "explicit_alias_declaration", "shared_persistent_identifier"]}}}}
+      ]
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": ["type", "description", "search_scope"],
+      "properties": {
+        "uncertainty_id": {"type": "string"},
+        "type": {"enum": ["not_reported", "insufficient_evidence", "source_conflict", "extraction_unreadable", "pending_alias_decision", "out_of_scope"]},
+        "description": {"type": "string", "minLength": 1},
+        "search_scope": {"type": "array", "items": {"type": "string"}},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}}
+      }
+    }
+  }
+}

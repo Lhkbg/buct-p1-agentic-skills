@@ -1,0 +1,11 @@
+experiment: synthetic-demo
+code_commit: syn0001
+model: logistic_regression
+learning_rate: 0.001
+batch_size: 16 samples
+train_hardware: NVIDIA A100 80GB
+validation_hardware: NVIDIA A100 80GB
+test_hardware: NVIDIA A100 80GB
+train_command: python train.py --config materials/config.yaml
+validation_command: python evaluate.py --split validation --config materials/config.yaml
+test_command: python evaluate.py --split test --config materials/config.yaml

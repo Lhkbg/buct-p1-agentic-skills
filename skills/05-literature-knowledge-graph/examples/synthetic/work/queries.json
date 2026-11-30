@@ -1,0 +1,46 @@
+{
+  "queries": [
+    {
+      "parameters": {
+        "depth": 1,
+        "target": "syn-primary:task:yieldbench"
+      },
+      "query_id": "q-evidence-yieldbench",
+      "query_type": "evidence_neighborhood"
+    },
+    {
+      "parameters": {
+        "condition_contains": "200 °C",
+        "object": "Beta-1",
+        "relation_type": "outperforms",
+        "subject": "Alpha-1"
+      },
+      "query_id": "q-directed-outperforms",
+      "query_type": "relation_search"
+    },
+    {
+      "parameters": {
+        "relation_type": "contradicts",
+        "subject": "Alpha-1"
+      },
+      "query_id": "q-no-contradiction",
+      "query_type": "relation_search"
+    },
+    {
+      "parameters": {
+        "min_sources": 2,
+        "target": "YieldBench"
+      },
+      "query_id": "q-cross-source-yieldbench",
+      "query_type": "cross_source_evidence"
+    },
+    {
+      "parameters": {
+        "min_sources": 2,
+        "target": "Alpha-1"
+      },
+      "query_id": "q-no-cross-source-alpha1",
+      "query_type": "cross_source_evidence"
+    }
+  ]
+}

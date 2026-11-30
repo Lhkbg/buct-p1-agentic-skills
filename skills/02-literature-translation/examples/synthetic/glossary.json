@@ -1,0 +1,38 @@
+{
+  "language_pair": "en-zh",
+  "terms": [
+    {
+      "source": "interfacial rheology",
+      "target": "界面流变学",
+      "status": "locked",
+      "evidence_segment_ids": ["s001"],
+      "notes": "SYNTHETIC lock for interface demonstration"
+    },
+    {
+      "source": "hydrogen-bonded",
+      "target": "氢键",
+      "status": "locked",
+      "evidence_segment_ids": ["s001"]
+    },
+    {
+      "source": "hydrogel",
+      "aliases": ["hydrogels"],
+      "target": "水凝胶",
+      "forbidden": ["水凝凝胶"],
+      "status": "locked",
+      "evidence_segment_ids": ["s001", "s002", "s004"]
+    },
+    {
+      "source": "storage modulus",
+      "target": "储能模量",
+      "status": "locked",
+      "evidence_segment_ids": ["s002"]
+    },
+    {
+      "source": "fitted value",
+      "target": "拟合值",
+      "status": "locked",
+      "evidence_segment_ids": ["s005"]
+    }
+  ]
+}

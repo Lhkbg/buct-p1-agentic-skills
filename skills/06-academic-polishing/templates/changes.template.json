@@ -1,0 +1,20 @@
+[
+  {
+    "id": "C0001",
+    "section": "section name or empty string",
+    "sentence_id": "S0001",
+    "kind": "sentence",
+    "original": "exact original sentence",
+    "revised": "exact revised sentence",
+    "types": ["none"],
+    "reason": "No language change is needed; retain the sentence verbatim.",
+    "sources": [
+      {"source_id": "src1", "locator": "section, sentence 1"}
+    ],
+    "semantic_review": {
+      "readback": "Claim, qualifiers, polarity, conditions, quantities, citations and cross-references are unchanged.",
+      "back_translation": null,
+      "status": "pass"
+    }
+  }
+]

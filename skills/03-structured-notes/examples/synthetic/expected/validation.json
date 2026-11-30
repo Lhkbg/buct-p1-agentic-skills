@@ -1,0 +1,8 @@
+{
+  "error_count": 0,
+  "findings": [],
+  "schema_version": "structured-reading-notes-v1",
+  "scope": "deterministic structure and provenance checks only; not semantic or scientific validation",
+  "status": "pass",
+  "warning_count": 0
+}

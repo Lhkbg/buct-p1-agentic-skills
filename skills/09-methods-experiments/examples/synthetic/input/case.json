@@ -1,0 +1,12 @@
+{
+  "case_id": "synthetic-methods-001",
+  "synthetic": true,
+  "output_contract": {
+    "deliverable_filename": "methods.md",
+    "language": "zh-CN",
+    "audience": "需要复核并重做实验的科研人员",
+    "required_sections": ["方法步骤", "训练设置", "验证设置", "测试设置", "数据集与划分", "基线与评价", "复现命令与限制"],
+    "required_artifacts": ["methods.md", "parameter_table.md", "evidence_index.md", "author_questions.md", "reproducibility.md", "result.json"],
+    "custom_contract_field": {"preserve_exactly": true}
+  }
+}

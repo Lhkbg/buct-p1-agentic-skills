@@ -1,0 +1,23 @@
+{
+  "error_count": 0,
+  "findings": [],
+  "info_count": 0,
+  "language_pair": "en-zh",
+  "limitations": [
+    "Literal and lexical checks do not prove translation adequacy, reference resolution, or OCR correctness.",
+    "Numbers inside recognized formulas/citations are checked by their dedicated literal checks, not double-counted as prose numbers.",
+    "Only configured terminology and language-pair markers are checked; candidates and unknown relations remain review items."
+  ],
+  "metrics": {
+    "aligned_unique_segments": 5,
+    "candidate_terms": 0,
+    "locked_terms": 5,
+    "source_segments": 5,
+    "translation_segments": 5
+  },
+  "ok": true,
+  "qa_version": "1.0.0",
+  "semantic_rules_applied": true,
+  "status": "pass",
+  "warning_count": 0
+}

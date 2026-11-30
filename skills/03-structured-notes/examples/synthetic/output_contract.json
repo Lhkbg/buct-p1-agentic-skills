@@ -1,0 +1,28 @@
+{
+  "required_fields": [
+    "case_id",
+    "status",
+    "main_output",
+    "structured_output",
+    "paper_card",
+    "section_notes",
+    "knowledge_points",
+    "conflicts",
+    "scope_note",
+    "sources",
+    "uncertainty",
+    "change_records"
+  ],
+  "properties": {
+    "main_output": {"type": "string"},
+    "structured_output": {"type": "string"},
+    "paper_card": {"type": "object"},
+    "section_notes": {"type": "array"},
+    "knowledge_points": {"type": "array"},
+    "conflicts": {"type": "array"},
+    "scope_note": {"type": "string"},
+    "sources": {"type": "array"},
+    "uncertainty": {"type": "array"},
+    "change_records": {"type": "array"}
+  }
+}

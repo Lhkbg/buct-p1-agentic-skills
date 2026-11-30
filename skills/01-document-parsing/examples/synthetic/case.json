@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-example-001",
+  "synthetic": true,
+  "materials": [
+    "paper.pdf"
+  ],
+  "output_contract": {
+    "answer": null,
+    "evidence": []
+  }
+}

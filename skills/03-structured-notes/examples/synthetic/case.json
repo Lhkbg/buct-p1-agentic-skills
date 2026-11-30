@@ -1,0 +1,7 @@
+{
+  "case_id": "synthetic-structured-notes-001",
+  "synthetic": true,
+  "notice": "SYNTHETIC interface example only; not an official case or scientific evidence.",
+  "output_contract_file": "output_contract.json",
+  "materials": ["materials/synthetic-paper.txt"]
+}

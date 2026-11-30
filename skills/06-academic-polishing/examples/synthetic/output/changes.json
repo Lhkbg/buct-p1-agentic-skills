@@ -1,0 +1,50 @@
+[
+  {
+    "id": "C0001",
+    "section": "Abstract",
+    "sentence_id": "S0001",
+    "kind": "sentence",
+    "original": "We assessed samples with surface plasmon resonance (SPR).",
+    "revised": "We assessed the samples using surface plasmon resonance (SPR).",
+    "types": ["word_choice", "clarity"],
+    "reason": "Add the article and replace the loose preposition with a precise description of the measurement method; retain the terminology and abbreviation.",
+    "sources": [{"source_id": "src1", "locator": "sentence 1"}],
+    "semantic_review": {
+      "readback": "The assessed entity and measurement method are unchanged; no qualifier, quantity or citation was added or removed.",
+      "back_translation": null,
+      "status": "pass"
+    }
+  },
+  {
+    "id": "C0002",
+    "section": "Abstract",
+    "sentence_id": "S0002",
+    "kind": "sentence",
+    "original": "The results suggest that treatment may reduce noise by 12.5% under dry conditions [1].",
+    "revised": "The results suggest that treatment may reduce noise by 12.5% under dry conditions [1].",
+    "types": ["none"],
+    "reason": "Retain the sentence: the English is clear and the hedges, condition, value and citation must remain unchanged.",
+    "sources": [{"source_id": "src1", "locator": "sentence 2"}],
+    "semantic_review": {
+      "readback": "The sentence is verbatim, including suggest, may, 12.5%, under dry conditions and [1].",
+      "back_translation": null,
+      "status": "pass"
+    }
+  },
+  {
+    "id": "C0003",
+    "section": "Abstract",
+    "sentence_id": "S0003",
+    "kind": "sentence",
+    "original": "Figure 1 shows all samples.",
+    "revised": "Figure 1 shows all samples.",
+    "types": ["none"],
+    "reason": "Retain the concise sentence and its figure reference and universal quantifier.",
+    "sources": [{"source_id": "src1", "locator": "sentence 3"}],
+    "semantic_review": {
+      "readback": "Figure 1 and all are preserved verbatim.",
+      "back_translation": null,
+      "status": "pass"
+    }
+  }
+]

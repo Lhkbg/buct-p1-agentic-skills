@@ -1,0 +1,20 @@
+{
+  "case_id": "synthetic-en-zh-001",
+  "status": "success",
+  "main_output": "bilingual.example.md",
+  "structured_output": "translation.json",
+  "glossary": "glossary.json",
+  "qa": "qa.example.json",
+  "sources": [
+    {
+      "material": "source_map.json",
+      "synthetic": true,
+      "segments": ["s001", "s002", "s003", "s004", "s005"],
+      "note": "Constructed synthetic source; no external scientific source is claimed."
+    }
+  ],
+  "uncertainty": [
+    "This checks the interface and deterministic rules only; it is not semantic validation or an official test."
+  ],
+  "change_records": []
+}

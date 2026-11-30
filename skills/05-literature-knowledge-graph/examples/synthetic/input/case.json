@@ -1,0 +1,25 @@
+{
+  "case_id": "synthetic-two-independent-papers-v1",
+  "title": "Synthetic primary study of YieldBench",
+  "doi": "synthetic-primary-doi-not-a-real-doi",
+  "authors": [
+    "Synthetic Author One",
+    "Synthetic Author Two"
+  ],
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "answer",
+      "sources",
+      "uncertainty",
+      "change_records"
+    ],
+    "graph_formats": [
+      "json",
+      "graphml"
+    ],
+    "minimum_executed_queries": 3,
+    "custom_case_note": "preserve-this-contract-value"
+  }
+}

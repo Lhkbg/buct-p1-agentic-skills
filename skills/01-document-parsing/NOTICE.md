@@ -1,0 +1,9 @@
+# Attribution and third-party notice
+
+The implementation in `scripts/` was written for this package. No source code or model weights were copied from the repositories below. Design review on 2026-11-30 considered their public GitHub documentation and issue discussions:
+
+- **Docling**, https://github.com/docling-project/docling — MIT License per https://github.com/docling-project/docling/blob/main/LICENSE. Borrowed at the *conceptual* level: a unified structured document and `prov.page_no`/`prov.bbox`-style provenance. This package independently emits JSON line/block/page/box anchors.
+- **MinerU**, https://github.com/opendatalab/MinerU — current repository describes a “MinerU Open Source License” based on Apache 2.0 with additional conditions, https://github.com/opendatalab/MinerU/blob/master/LICENSE.md. Borrowed only the documented distinction between rich intermediate block data and simplified content/Markdown views, and the Agent-Skill emphasis on OCR, inspection, and citation. No MinerU code or assets are included; additional license conditions were not treated as permissive code-reuse permission.
+- **GROBID**, https://github.com/grobidOrg/grobid (formerly under `kermitt2`) — Apache License 2.0 per https://github.com/grobidOrg/grobid/blob/master/LICENSE. Borrowed the conceptual emphasis on scholarly metadata/full-text/reference structuring and optional PDF coordinates. This lightweight implementation uses heading/reference heuristics rather than GROBID models or code.
+
+Poppler tools are invoked as separate executables and are not redistributed. Tesseract is an optional separate executable and is not redistributed. Their licenses, language-data licenses, documentation, and installation terms remain with their respective projects. Exact repository commits could not be verified during the isolated review, so this notice intentionally does not pin or invent commit hashes.

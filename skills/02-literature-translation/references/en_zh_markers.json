@@ -1,0 +1,78 @@
+{
+  "language_pair": "en-zh",
+  "version": "1.0.0",
+  "purpose": "Conservative lexical alarms only; a marker match does not establish semantic equivalence.",
+  "negation": {
+    "source": [
+      "not", "no", "never", "neither", "nor", "without", "cannot", "can't",
+      "could not", "did not", "does not", "do not", "lack", "lacks", "lacked",
+      "lacking", "absence", "absent", "fail", "fails", "failed", "failure"
+    ],
+    "target": [
+      "不", "未", "无", "没有", "并非", "并不", "不能", "无法", "缺乏", "不存在",
+      "并未", "并无", "不再", "非", "失败"
+    ]
+  },
+  "relations": [
+    {
+      "name": "possibility_modality",
+      "kind": "qualifier",
+      "source": ["may", "might", "could", "possibly", "potentially", "likely", "unlikely"],
+      "target": ["可能", "或许", "也许", "潜在", "有望"]
+    },
+    {
+      "name": "approximation",
+      "kind": "qualifier",
+      "source": ["approximately", "approx.", "roughly", "nearly", "around", "~"],
+      "target": ["约", "大约", "近", "近似", "~"]
+    },
+    {
+      "name": "exclusive_restriction",
+      "kind": "qualifier",
+      "source": ["only", "exclusively", "solely"],
+      "target": ["仅", "只", "唯一", "单独"]
+    },
+    {
+      "name": "lower_bound",
+      "kind": "qualifier",
+      "source": ["at least", "minimum of", ">=", "≥"],
+      "target": ["至少", "最低", "不少于", ">=", "≥"]
+    },
+    {
+      "name": "upper_bound",
+      "kind": "qualifier",
+      "source": ["at most", "no more than", "up to", "maximum of", "<=", "≤"],
+      "target": ["至多", "最多", "不超过", "<=", "≤"]
+    },
+    {
+      "name": "universal_scope",
+      "kind": "qualifier",
+      "source": ["all", "each", "every", "any"],
+      "target": ["所有", "全部", "各", "每", "任一", "任何"]
+    },
+    {
+      "name": "respective_mapping",
+      "kind": "qualifier",
+      "source": ["respectively"],
+      "target": ["分别", "各自"]
+    },
+    {
+      "name": "contrast_or_concession",
+      "kind": "relation",
+      "source": ["although", "though", "however", "whereas", "despite", "in spite of", "but", "yet"],
+      "target": ["尽管", "虽然", "然而", "但是", "但", "不过", "而", "相反"]
+    },
+    {
+      "name": "causal_relation",
+      "kind": "relation",
+      "source": ["because", "due to", "therefore", "thus", "hence", "consequently", "leads to", "lead to", "resulted in", "caused by"],
+      "target": ["因为", "由于", "因此", "所以", "从而", "导致", "引起", "故"]
+    },
+    {
+      "name": "hedged_evidence",
+      "kind": "qualifier",
+      "source": ["suggest", "suggests", "suggested", "indicate", "indicates", "indicated"],
+      "target": ["提示", "表明", "说明", "可能", "暗示"]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "synthetic-academic-polishing-001",
+  "synthetic": true,
+  "task": "Polish the supplied English abstract sentences for general academic readers using light, minimal edits.",
+  "audience": "general academic readers",
+  "genre": "journal abstract",
+  "language": "en",
+  "edit_strength": "light",
+  "materials": [
+    {"path": "materials/source.md", "role": "original_text"},
+    {"path": "materials/glossary.json", "role": "terminology"}
+  ],
+  "output_contract": {
+    "primary_output": {"path": "polished.md", "media_type": "text/markdown"},
+    "change_records": {"path": "changes.json", "readable_path": "changes.md"},
+    "required_files": ["polished.md", "changes.json", "changes.md", "terminology.json", "result.json"],
+    "required_fields": ["case_id", "status", "sources", "uncertainty", "change_records"],
+    "language": "en"
+  }
+}

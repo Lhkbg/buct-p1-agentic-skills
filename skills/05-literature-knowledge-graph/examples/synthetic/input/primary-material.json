@@ -1,0 +1,32 @@
+{
+  "source_id": "syn-primary",
+  "metadata": {
+    "title": "Synthetic primary study of YieldBench",
+    "doi": "synthetic-primary-doi-not-a-real-doi",
+    "authors": ["Synthetic Author One", "Synthetic Author Two"],
+    "license": "CC0-1.0",
+    "synthetic": true
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "syn-primary.p01",
+      "section": "Methods",
+      "text": "This entirely synthetic paper defines YieldBench as a catalyst-yield scoring task with results reported in arbitrary units."
+    },
+    {
+      "paragraph_id": "syn-primary.p02",
+      "section": "Methods",
+      "text": "We prepared physical sample Alpha-1 (also A1) by the generic sol-gel method at 200 °C and used YieldBench."
+    },
+    {
+      "paragraph_id": "syn-primary.p03",
+      "section": "Results",
+      "text": "At 200 °C, Alpha-1 produced a yield measurement of 42 arbitrary units on YieldBench."
+    },
+    {
+      "paragraph_id": "syn-primary.p04",
+      "section": "Results",
+      "text": "At 200 °C on YieldBench, Alpha-1 outperformed comparator sample Beta-1."
+    }
+  ]
+}

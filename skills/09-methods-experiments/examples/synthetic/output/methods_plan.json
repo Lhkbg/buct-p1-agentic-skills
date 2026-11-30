@@ -1,0 +1,654 @@
+{
+  "case_id": "synthetic-methods-001",
+  "parameters": [
+    {
+      "id": "P-MODEL",
+      "name": "model",
+      "value": "logistic_regression",
+      "unit": null,
+      "object": "classifier",
+      "phase": "training",
+      "evidence": [
+        {
+          "source_path": "materials/config.yaml",
+          "locator": "line=3",
+          "excerpt": "model: logistic_regression"
+        }
+      ]
+    },
+    {
+      "id": "P-LR",
+      "name": "learning_rate",
+      "value": 0.001,
+      "unit": null,
+      "object": "optimizer",
+      "phase": "training",
+      "evidence": [
+        {
+          "source_path": "materials/config.yaml",
+          "locator": "line=4",
+          "excerpt": "learning_rate: 0.001"
+        }
+      ]
+    },
+    {
+      "id": "P-BATCH",
+      "name": "batch_size",
+      "value": 16,
+      "unit": "samples",
+      "object": "training loader",
+      "phase": "training",
+      "evidence": [
+        {
+          "source_path": "materials/config.yaml",
+          "locator": "line=5",
+          "excerpt": "batch_size: 16 samples"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "S-LOAD",
+      "order": 1,
+      "input": "config.yaml 与 synthtab.csv",
+      "operation": "read_config_and_validate_columns",
+      "output": "validated_table",
+      "decision": "必需字段存在则继续，否则停止",
+      "evidence": [
+        {
+          "source_path": "materials/train.log",
+          "locator": "line=2",
+          "excerpt": "step=S-LOAD input=config.yaml and synthtab.csv operation=read_config_and_validate_columns output=validated_table decision=continue_if_required_columns_exist_otherwise_stop"
+        },
+        {
+          "source_path": "materials/train.py",
+          "locator": "line=15-20",
+          "excerpt": "def validate_columns(columns):\n    required = {\"feature_1\", \"feature_2\", \"label\"}\n    missing = sorted(required - set(columns))\n    if missing:\n        raise ValueError(json.dumps({\"missing_columns\": missing}))\n    return True"
+        }
+      ]
+    },
+    {
+      "id": "S-PREP",
+      "order": 2,
+      "input": "validated_table",
+      "operation": "median_imputation_and_standardization",
+      "output": "preprocessed_features",
+      "decision": "仅在训练子集拟合预处理，再应用到验证和测试子集",
+      "evidence": [
+        {
+          "source_path": "materials/dataset.md",
+          "locator": "line=3",
+          "excerpt": "step=S-PREP input=validated_table operation=median_imputation_and_standardization output=preprocessed_features decision=fit_preprocessing_on_training_only_then_apply_to_validation_and_testing"
+        }
+      ]
+    },
+    {
+      "id": "S-TRAIN",
+      "order": 3,
+      "input": "preprocessed_training_features",
+      "operation": "fit_logistic_regression",
+      "output": "trained_model",
+      "decision": "按验证集 macro_f1 选择检查点",
+      "evidence": [
+        {
+          "source_path": "materials/train.log",
+          "locator": "line=4",
+          "excerpt": "step=S-TRAIN input=preprocessed_training_features operation=fit_logistic_regression output=trained_model decision=select_checkpoint_by_validation_macro_f1"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "SET-TRAIN",
+      "phase": "training",
+      "hardware": {
+        "value": "NVIDIA A100 80GB",
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=1",
+            "excerpt": "phase=training hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "software_versions": {
+        "value": "Python 3.11.8; PyTorch 2.2.1",
+        "evidence": [
+          {
+            "source_path": "materials/environment.txt",
+            "locator": "line=1",
+            "excerpt": "software_versions=Python 3.11.8; PyTorch 2.2.1"
+          }
+        ]
+      },
+      "seed": {
+        "value": [
+          11,
+          22,
+          33
+        ],
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=1",
+            "excerpt": "phase=training hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "repeats": {
+        "value": 3,
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=1",
+            "excerpt": "phase=training hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SET-VALIDATION",
+      "phase": "validation",
+      "hardware": {
+        "value": "NVIDIA A100 80GB",
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=3",
+            "excerpt": "phase=validation hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "software_versions": {
+        "value": "Python 3.11.8; PyTorch 2.2.1",
+        "evidence": [
+          {
+            "source_path": "materials/environment.txt",
+            "locator": "line=1",
+            "excerpt": "software_versions=Python 3.11.8; PyTorch 2.2.1"
+          }
+        ]
+      },
+      "seed": {
+        "value": [
+          11,
+          22,
+          33
+        ],
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=3",
+            "excerpt": "phase=validation hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "repeats": {
+        "value": 3,
+        "evidence": [
+          {
+            "source_path": "materials/train.log",
+            "locator": "line=3",
+            "excerpt": "phase=validation hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SET-TEST",
+      "phase": "testing",
+      "hardware": {
+        "value": "NVIDIA A100 80GB",
+        "evidence": [
+          {
+            "source_path": "materials/test.log",
+            "locator": "line=1",
+            "excerpt": "phase=testing hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "software_versions": {
+        "value": "Python 3.11.8; PyTorch 2.2.1",
+        "evidence": [
+          {
+            "source_path": "materials/environment.txt",
+            "locator": "line=1",
+            "excerpt": "software_versions=Python 3.11.8; PyTorch 2.2.1"
+          }
+        ]
+      },
+      "seed": {
+        "value": [
+          11,
+          22,
+          33
+        ],
+        "evidence": [
+          {
+            "source_path": "materials/test.log",
+            "locator": "line=1",
+            "excerpt": "phase=testing hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      },
+      "repeats": {
+        "value": 3,
+        "evidence": [
+          {
+            "source_path": "materials/test.log",
+            "locator": "line=1",
+            "excerpt": "phase=testing hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3"
+          }
+        ]
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D-MAIN",
+      "name": "SynthTab",
+      "evidence": [
+        {
+          "source_path": "materials/dataset.md",
+          "locator": "line=1",
+          "excerpt": "dataset=SynthTab version=v1 total_count=900 rows"
+        }
+      ],
+      "version": {
+        "value": "v1",
+        "evidence": [
+          {
+            "source_path": "materials/dataset.md",
+            "locator": "line=1",
+            "excerpt": "dataset=SynthTab version=v1 total_count=900 rows"
+          }
+        ]
+      },
+      "size": {
+        "value": 900,
+        "unit": "rows",
+        "evidence": [
+          {
+            "source_path": "materials/dataset.md",
+            "locator": "line=1",
+            "excerpt": "dataset=SynthTab version=v1 total_count=900 rows"
+          }
+        ]
+      },
+      "preprocessing_step_ids": [
+        "S-PREP"
+      ],
+      "splits": [
+        {
+          "subset": "training",
+          "count": {
+            "value": 630,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=4",
+                "excerpt": "split=training count=630 proportion=70% random_method=stratified_random split_seed=101 purpose=model_fitting"
+              }
+            ]
+          },
+          "proportion": {
+            "value": "70%",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=4",
+                "excerpt": "split=training count=630 proportion=70% random_method=stratified_random split_seed=101 purpose=model_fitting"
+              }
+            ]
+          },
+          "random_method": {
+            "value": "stratified_random",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=4",
+                "excerpt": "split=training count=630 proportion=70% random_method=stratified_random split_seed=101 purpose=model_fitting"
+              }
+            ]
+          },
+          "seed": {
+            "value": 101,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=4",
+                "excerpt": "split=training count=630 proportion=70% random_method=stratified_random split_seed=101 purpose=model_fitting"
+              }
+            ]
+          },
+          "purpose": "model_fitting"
+        },
+        {
+          "subset": "validation",
+          "count": {
+            "value": 135,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=5",
+                "excerpt": "split=validation count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=checkpoint_selection"
+              }
+            ]
+          },
+          "proportion": {
+            "value": "15%",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=5",
+                "excerpt": "split=validation count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=checkpoint_selection"
+              }
+            ]
+          },
+          "random_method": {
+            "value": "stratified_random",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=5",
+                "excerpt": "split=validation count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=checkpoint_selection"
+              }
+            ]
+          },
+          "seed": {
+            "value": 101,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=5",
+                "excerpt": "split=validation count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=checkpoint_selection"
+              }
+            ]
+          },
+          "purpose": "checkpoint_selection"
+        },
+        {
+          "subset": "testing",
+          "count": {
+            "value": 135,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=6",
+                "excerpt": "split=testing count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=final_evaluation"
+              }
+            ]
+          },
+          "proportion": {
+            "value": "15%",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=6",
+                "excerpt": "split=testing count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=final_evaluation"
+              }
+            ]
+          },
+          "random_method": {
+            "value": "stratified_random",
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=6",
+                "excerpt": "split=testing count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=final_evaluation"
+              }
+            ]
+          },
+          "seed": {
+            "value": 101,
+            "evidence": [
+              {
+                "source_path": "materials/dataset.md",
+                "locator": "line=6",
+                "excerpt": "split=testing count=135 proportion=15% random_method=stratified_random split_seed=101 purpose=final_evaluation"
+              }
+            ]
+          },
+          "purpose": "final_evaluation"
+        }
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "E-TEST",
+      "phase": "testing",
+      "metrics": [
+        {
+          "name": "macro_f1",
+          "statistic": {
+            "value": "mean_and_standard_deviation",
+            "evidence": [
+              {
+                "source_path": "materials/test.log",
+                "locator": "line=2",
+                "excerpt": "evaluation metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          },
+          "repeats": {
+            "value": 3,
+            "evidence": [
+              {
+                "source_path": "materials/test.log",
+                "locator": "line=2",
+                "excerpt": "evaluation metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          },
+          "seed_set": {
+            "value": [
+              11,
+              22,
+              33
+            ],
+            "evidence": [
+              {
+                "source_path": "materials/test.log",
+                "locator": "line=2",
+                "excerpt": "evaluation metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "baselines": [
+    {
+      "id": "B-MAIN",
+      "name": "SynthBase",
+      "evidence": [
+        {
+          "source_path": "materials/baseline.md",
+          "locator": "line=1",
+          "excerpt": "baseline=SynthBase version=1.4 baseline_budget=12h proposed_budget=12h same_budget=true"
+        }
+      ],
+      "version": {
+        "value": "1.4",
+        "evidence": [
+          {
+            "source_path": "materials/baseline.md",
+            "locator": "line=1",
+            "excerpt": "baseline=SynthBase version=1.4 baseline_budget=12h proposed_budget=12h same_budget=true"
+          }
+        ]
+      },
+      "same_budget": {
+        "value": true,
+        "evidence": [
+          {
+            "source_path": "materials/baseline.md",
+            "locator": "line=1",
+            "excerpt": "baseline=SynthBase version=1.4 baseline_budget=12h proposed_budget=12h same_budget=true"
+          }
+        ]
+      },
+      "budget": {
+        "value": "12h",
+        "evidence": [
+          {
+            "source_path": "materials/baseline.md",
+            "locator": "line=1",
+            "excerpt": "baseline=SynthBase version=1.4 baseline_budget=12h proposed_budget=12h same_budget=true"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "name": "macro_f1",
+          "statistic": {
+            "value": "mean_and_standard_deviation",
+            "evidence": [
+              {
+                "source_path": "materials/baseline.md",
+                "locator": "line=2",
+                "excerpt": "baseline_metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          },
+          "repeats": {
+            "value": 3,
+            "evidence": [
+              {
+                "source_path": "materials/baseline.md",
+                "locator": "line=2",
+                "excerpt": "baseline_metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          },
+          "seed_set": {
+            "value": [
+              11,
+              22,
+              33
+            ],
+            "evidence": [
+              {
+                "source_path": "materials/baseline.md",
+                "locator": "line=2",
+                "excerpt": "baseline_metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "reproducibility": {
+    "code_version": {
+      "value": "syn0001",
+      "evidence": [
+        {
+          "source_path": "materials/config.yaml",
+          "locator": "line=2",
+          "excerpt": "code_commit: syn0001"
+        }
+      ]
+    },
+    "environment": {
+      "value": "Python 3.11.8; PyTorch 2.2.1; Ubuntu 22.04",
+      "evidence": [
+        {
+          "source_path": "materials/environment.txt",
+          "locator": "line=1-2",
+          "excerpt": "software_versions=Python 3.11.8; PyTorch 2.2.1\nos=Ubuntu 22.04"
+        }
+      ]
+    },
+    "data_access": {
+      "value": "local path materials/synthtab.csv recorded by the author; raw data are not bundled in this synthetic interface example",
+      "evidence": [
+        {
+          "source_path": "materials/dataset.md",
+          "locator": "line=2",
+          "excerpt": "data_access=local path materials/synthtab.csv recorded by the author; raw data are not bundled in this synthetic interface example"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "id": "R-TRAIN",
+        "phase": "training",
+        "working_directory": "repository root",
+        "command": {
+          "value": "python train.py --config materials/config.yaml",
+          "evidence": [
+            {
+              "source_path": "materials/config.yaml",
+              "locator": "line=9",
+              "excerpt": "train_command: python train.py --config materials/config.yaml"
+            }
+          ]
+        }
+      },
+      {
+        "id": "R-VALIDATION",
+        "phase": "validation",
+        "working_directory": "repository root",
+        "command": {
+          "value": "python evaluate.py --split validation --config materials/config.yaml",
+          "evidence": [
+            {
+              "source_path": "materials/config.yaml",
+              "locator": "line=10",
+              "excerpt": "validation_command: python evaluate.py --split validation --config materials/config.yaml"
+            }
+          ]
+        }
+      },
+      {
+        "id": "R-TEST",
+        "phase": "testing",
+        "working_directory": "repository root",
+        "command": {
+          "value": "python evaluate.py --split test --config materials/config.yaml",
+          "evidence": [
+            {
+              "source_path": "materials/config.yaml",
+              "locator": "line=11",
+              "excerpt": "test_command: python evaluate.py --split test --config materials/config.yaml"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "limitations": [
+    {
+      "id": "L-MISSING",
+      "scenario": "required columns are absent from synthtab.csv",
+      "expected_failure": "loading_stops_at_column_validation",
+      "scope": "applies_to_the_recorded_S-LOAD_check",
+      "evidence": [
+        {
+          "source_path": "materials/dataset.md",
+          "locator": "line=7",
+          "excerpt": "limitation_scenario=required columns are absent from synthtab.csv expected_failure=loading_stops_at_column_validation scope=applies_to_the_recorded_S-LOAD_check"
+        }
+      ]
+    },
+    {
+      "id": "L-DATA",
+      "scenario": "raw data are not bundled in this synthetic interface example",
+      "expected_failure": "recorded commands cannot be rerun from this interface example alone",
+      "scope": "applies to the synthetic package, not a claim about the author's original environment",
+      "evidence": [
+        {
+          "source_path": "materials/dataset.md",
+          "locator": "line=2",
+          "excerpt": "data_access=local path materials/synthtab.csv recorded by the author; raw data are not bundled in this synthetic interface example"
+        }
+      ]
+    }
+  ],
+  "gaps": []
+}

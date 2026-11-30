@@ -1,0 +1,57 @@
+{
+  "document_id": "synthetic-document",
+  "synthetic": true,
+  "language_pair": "en-zh",
+  "protected_map": {
+    "[[FORMULA:F001]]": "$E=mc^2$",
+    "[[CITATION:C001]]": "[2]"
+  },
+  "segments": [
+    {
+      "id": "s001",
+      "kind": "title",
+      "page_start": 1,
+      "page_end": 1,
+      "source_block_ids": ["p001-b001"],
+      "source": "Interfacial rheology of hydrogen-bonded hydrogels"
+    },
+    {
+      "id": "s002",
+      "kind": "paragraph",
+      "section": "Results",
+      "page_start": 1,
+      "page_end": 1,
+      "source_block_ids": ["p001-b004"],
+      "source": "The hydrogel did not fail at 25 °C, although the storage modulus may decrease by 12.5%. The response follows $G' = G_0(1 + \\omega^2)$ [1]."
+    },
+    {
+      "id": "s003",
+      "kind": "paragraph",
+      "section": "Results",
+      "page_start": 2,
+      "page_end": 3,
+      "source_block_ids": ["p002-b006", "p003-b001"],
+      "raw_fragments": [
+        {"block_id": "p002-b006", "page": 2, "text": "Only sample A was stable at pH 7.0; samples B and C released"},
+        {"block_id": "p003-b001", "page": 3, "text": "0.30 mg and 0.45 mg of dye, respectively (Smith et al., 2020)."}
+      ],
+      "source": "Only sample A was stable at pH 7.0; samples B and C released 0.30 mg and 0.45 mg of dye, respectively (Smith et al., 2020)."
+    },
+    {
+      "id": "s004",
+      "kind": "figure_caption",
+      "page_start": 3,
+      "page_end": 3,
+      "source_block_ids": ["p003-b004"],
+      "source": "Figure 2: The control hydrogel shows no dye release at 25 °C."
+    },
+    {
+      "id": "s005",
+      "kind": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "source_block_ids": ["p003-b005"],
+      "source": "The fitted value is $E=mc^2$ [2]."
+    }
+  ]
+}

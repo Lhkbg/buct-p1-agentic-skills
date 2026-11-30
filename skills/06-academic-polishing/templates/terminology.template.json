@@ -1,0 +1,21 @@
+{
+  "entries": [
+    {
+      "source": "source-language term or original canonical term",
+      "approved": "required target-language or canonical term",
+      "variants": ["known variant to review"],
+      "case_sensitive": false,
+      "evidence": [{"source_id": "src1", "locator": "section, sentence 1"}]
+    }
+  ],
+  "abbreviations": [
+    {
+      "abbr": "ABBR",
+      "full_form": null,
+      "first_occurrence": null,
+      "scope": "document",
+      "status": "review_required"
+    }
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,13 @@
+{
+  "required_fields": [
+    "case_id",
+    "status",
+    "main_output",
+    "structured_output",
+    "glossary",
+    "qa",
+    "sources",
+    "uncertainty",
+    "change_records"
+  ]
+}

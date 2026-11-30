@@ -1,0 +1,190 @@
+{
+  "deliverable_filename": "manuscript.md",
+  "required_sections": [
+    "background",
+    "related_work",
+    "gap",
+    "contributions"
+  ],
+  "required_artifacts": [
+    "manuscript.md",
+    "references.md",
+    "evidence_matrix.md",
+    "related_work_groups.md",
+    "gap_chains.md",
+    "contribution_alignment.md",
+    "result.json",
+    "qa_report.json"
+  ],
+  "citation_style": "pandoc",
+  "audience": "synthetic_reviewers",
+  "custom_contract_field": "preserved-verbatim",
+  "case_id": "synthetic-intro-related-001",
+  "status": "success",
+  "artifacts": {
+    "manuscript": "manuscript.md",
+    "references": "references.md",
+    "evidence_matrix": "evidence_matrix.md",
+    "related_work_groups": "related_work_groups.md",
+    "gap_chains": "gap_chains.md",
+    "contribution_alignment": "contribution_alignment.md",
+    "qa_report": "qa_report.json",
+    "change_records": "change_records.json"
+  },
+  "sources": [
+    {
+      "citation_key": "synth-a-2022",
+      "title": "合成文献甲：单条件路由",
+      "authors": [
+        "甲作者"
+      ],
+      "year": "2022",
+      "venue": "合成期刊",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-a-2022",
+      "metadata_excerpt": "题名：合成文献甲：单条件路由；作者：甲作者；年份：2022；来源：合成期刊。",
+      "verification": {
+        "metadata_source_match": "pass",
+        "online_verification": "not_checked",
+        "detail": "source_excerpt_and_locator_matched"
+      }
+    },
+    {
+      "citation_key": "synth-b-2023",
+      "title": "合成文献乙：多条件路由",
+      "authors": [
+        "乙作者"
+      ],
+      "year": "2023",
+      "venue": "合成会议",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-b-2023",
+      "metadata_excerpt": "题名：合成文献乙：多条件路由；作者：乙作者；年份：2023；来源：合成会议。",
+      "verification": {
+        "metadata_source_match": "pass",
+        "online_verification": "not_checked",
+        "detail": "source_excerpt_and_locator_matched"
+      }
+    }
+  ],
+  "uncertainty": [],
+  "change_records": [
+    {
+      "sequence": 1,
+      "action": "read_case",
+      "case_id": "synthetic-intro-related-001",
+      "task_sha256": "sha256:f6501d3912d6053489ffbd0e31422bbc4adbe9deb87017d80c42dcb7af4b6620",
+      "materials": [
+        {
+          "source_path": "materials/literature.md",
+          "sha256": "sha256:db61dd9a5befba5a253a45bbd21cc1b185398bc75426b35da8210cd87dd693e7"
+        },
+        {
+          "source_path": "materials/own-paper.md",
+          "sha256": "sha256:45eaa425fe556bae8a2e3f9030661b019ed7f8c29834baa1d0e0fdb5e8c4a7ca"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "action": "read_agent_writing_plan",
+      "path": "writing_plan.json",
+      "sha256": "sha256:1b1a91155e05dc93873e8544bd38265d8dd4723056ecbabb48945b209288f6bb"
+    },
+    {
+      "sequence": 3,
+      "action": "read_agent_draft",
+      "path": "manuscript.md",
+      "sha256": "sha256:93e88f4ae1c70c1192991528719ddcefe3e2a3f34ab4052fda5ac776781541bf"
+    },
+    {
+      "sequence": 4,
+      "action": "create_editable_artifact",
+      "path": "manuscript.md",
+      "sha256": "sha256:93e88f4ae1c70c1192991528719ddcefe3e2a3f34ab4052fda5ac776781541bf",
+      "origin": "agent_draft"
+    },
+    {
+      "sequence": 5,
+      "action": "create_editable_artifact",
+      "path": "references.md",
+      "sha256": "sha256:902e2819ac7525c6fe32c0960e4c4def5d90e7766ffd32dd00149f54ee897f49",
+      "origin": "agent_writing_plan"
+    },
+    {
+      "sequence": 6,
+      "action": "create_editable_artifact",
+      "path": "evidence_matrix.md",
+      "sha256": "sha256:f9168261a710deb8feccf9cec1348b02a0f881f48c995fd8a4d5fed9c0a375ff",
+      "origin": "agent_writing_plan"
+    },
+    {
+      "sequence": 7,
+      "action": "create_editable_artifact",
+      "path": "related_work_groups.md",
+      "sha256": "sha256:1859d57db99d2408e53ab4adcb7c8094ba70dfa29a420a7e150f6e7dcd2e74d3",
+      "origin": "agent_writing_plan"
+    },
+    {
+      "sequence": 8,
+      "action": "create_editable_artifact",
+      "path": "gap_chains.md",
+      "sha256": "sha256:f2fad38ef3469703a5514bc222e453da376125c80fa2e6167de75a27beca7058",
+      "origin": "agent_writing_plan"
+    },
+    {
+      "sequence": 9,
+      "action": "create_editable_artifact",
+      "path": "contribution_alignment.md",
+      "sha256": "sha256:56de8ef84957439a91f9ad8cc092d94a691feba51b6f78e65192342b18a995de",
+      "origin": "agent_writing_plan"
+    },
+    {
+      "sequence": 10,
+      "action": "independent_deterministic_qa",
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "report": "qa_report.json",
+    "official_test": false
+  },
+  "counts": {
+    "sources": 2,
+    "claims": 7,
+    "groups": 1,
+    "gaps": 1,
+    "contributions": 2,
+    "materials": 2,
+    "qa_errors": 0,
+    "qa_warnings": 0
+  },
+  "output_contract": {
+    "deliverable_filename": "manuscript.md",
+    "required_sections": [
+      "background",
+      "related_work",
+      "gap",
+      "contributions"
+    ],
+    "required_artifacts": [
+      "manuscript.md",
+      "references.md",
+      "evidence_matrix.md",
+      "related_work_groups.md",
+      "gap_chains.md",
+      "contribution_alignment.md",
+      "result.json",
+      "qa_report.json"
+    ],
+    "citation_style": "pandoc",
+    "audience": "synthetic_reviewers",
+    "custom_contract_field": "preserved-verbatim"
+  },
+  "synthetic": true
+}

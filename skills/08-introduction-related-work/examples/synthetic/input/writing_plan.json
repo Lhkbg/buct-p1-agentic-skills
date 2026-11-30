@@ -1,0 +1,141 @@
+{
+  "sources": [
+    {
+      "citation_key": "synth-a-2022",
+      "title": "合成文献甲：单条件路由",
+      "authors": ["甲作者"],
+      "year": "2022",
+      "venue": "合成期刊",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-a-2022",
+      "metadata_excerpt": "题名：合成文献甲：单条件路由；作者：甲作者；年份：2022；来源：合成期刊。"
+    },
+    {
+      "citation_key": "synth-b-2023",
+      "title": "合成文献乙：多条件路由",
+      "authors": ["乙作者"],
+      "year": "2023",
+      "venue": "合成会议",
+      "source_path": "materials/literature.md",
+      "locator": "source-synth-b-2023",
+      "metadata_excerpt": "题名：合成文献乙：多条件路由；作者：乙作者；年份：2023；来源：合成会议。"
+    }
+  ],
+  "anchors": [],
+  "claims": [
+    {
+      "claim_id": "C-BG1",
+      "section": "background",
+      "claim_type": "literature_fact",
+      "statement": "合成文献甲只在单条件数据上评价路由方法",
+      "citation_keys": ["synth-a-2022"],
+      "support_note": "摘录明确限定单条件数据上的评价。",
+      "evidence": [
+        {"citation_key": "synth-a-2022", "source_path": "materials/literature.md", "locator": "source-synth-a-2022", "excerpt": "本合成工作研究单条件路由，仅报告单条件数据上的评价，未评价跨条件场景。"}
+      ]
+    },
+    {
+      "claim_id": "C-RW1",
+      "section": "related_work",
+      "claim_type": "literature_fact",
+      "statement": "合成文献甲将评价限定在单条件数据，未报告跨条件场景",
+      "citation_keys": ["synth-a-2022"],
+      "support_note": "原文同时给出单条件评价和未评价跨条件场景。",
+      "evidence": [
+        {"citation_key": "synth-a-2022", "source_path": "materials/literature.md", "locator": "source-synth-a-2022", "excerpt": "本合成工作研究单条件路由，仅报告单条件数据上的评价，未评价跨条件场景。"}
+      ]
+    },
+    {
+      "claim_id": "C-RW2",
+      "section": "related_work",
+      "claim_type": "literature_fact",
+      "statement": "合成文献乙虽然使用多条件输入，但其评价仍未覆盖跨条件场景",
+      "citation_keys": ["synth-b-2023"],
+      "support_note": "原文说明多条件输入与同条件内评价，并明确未评价跨条件场景。",
+      "evidence": [
+        {"citation_key": "synth-b-2023", "source_path": "materials/literature.md", "locator": "source-synth-b-2023", "excerpt": "本合成工作使用多条件输入，但实验仅评价同一条件内的数据，未评价跨条件场景。"}
+      ]
+    },
+    {
+      "claim_id": "C-RW3",
+      "section": "related_work",
+      "claim_type": "author_judgment",
+      "statement": "[作者判断] 路线甲与路线乙的共同评价边界是均未覆盖跨条件场景，二者不能据此推断实际跨条件性能",
+      "citation_keys": ["synth-a-2022", "synth-b-2023"],
+      "support_note": "这是对 C-RW1 与 C-RW2 的并置判断，不是文献原句。",
+      "evidence": []
+    },
+    {
+      "claim_id": "C-GAP1",
+      "section": "gap",
+      "claim_type": "author_judgment",
+      "statement": "[作者判断] 上述评价范围共同留下跨条件评价这一待验证问题；本合成示例只检验该场景，不主张解决其他路由问题",
+      "citation_keys": ["synth-a-2022", "synth-b-2023"],
+      "support_note": "空白推导仅覆盖评价场景，不外推到实际性能。",
+      "evidence": []
+    },
+    {
+      "claim_id": "C-CON1",
+      "section": "contributions",
+      "claim_type": "own_method",
+      "statement": "本合成稿实现双条件路由模块，其结构由图1给出",
+      "citation_keys": [],
+      "support_note": "本文方法段和图1给出相同模块。",
+      "evidence": [
+        {"source_path": "materials/own-paper.md", "locator": "method", "excerpt": "本合成稿实现双条件路由模块，其结构由图1给出。"}
+      ]
+    },
+    {
+      "claim_id": "C-CON2",
+      "section": "contributions",
+      "claim_type": "own_result",
+      "statement": "在合成数据上，表1记录双条件方法的误差为0.30，单条件基线为0.40",
+      "citation_keys": [],
+      "support_note": "表1原文包含相同条件下的两个数值。",
+      "evidence": [
+        {"source_path": "materials/own-paper.md", "locator": "table-1", "excerpt": "表1：在人工构造数据上，双条件方法的误差为0.30，单条件基线为0.40。"}
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "G1",
+      "group_type": "method",
+      "title": "按方法路线：条件路由",
+      "comparison_dimensions": ["输入条件", "评价范围"],
+      "comparison": "[作者判断] 路线甲与路线乙的共同评价边界是均未覆盖跨条件场景，二者不能据此推断实际跨条件性能",
+      "claim_ids": ["C-RW1", "C-RW2", "C-RW3"]
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "GAP1",
+      "gap_type": "uncovered_scenario",
+      "statement": "[作者判断] 上述评价范围共同留下跨条件评价这一待验证问题；本合成示例只检验该场景，不主张解决其他路由问题",
+      "basis_claim_ids": ["C-RW1", "C-RW2"],
+      "inference": "两条已引文献事实都明确未评价跨条件场景，因此只能推出该评价场景未被这两项合成工作覆盖。",
+      "response_contribution_ids": ["CON1", "CON2"],
+      "scope_limit": "只对应人工构造数据上的跨条件评价，不推出真实任务有效性或其他路由问题的空白。"
+    }
+  ],
+  "contributions": [
+    {
+      "contribution_id": "CON1",
+      "claim_id": "C-CON1",
+      "contribution_type": "method",
+      "statement": "本合成稿实现双条件路由模块，其结构由图1给出",
+      "method_anchor": "materials/own-paper.md#method",
+      "evidence_anchors": ["materials/own-paper.md#fig-1"],
+      "scope": "仅限合成双条件路由结构。"
+    },
+    {
+      "contribution_id": "CON2",
+      "claim_id": "C-CON2",
+      "contribution_type": "experiment",
+      "statement": "在合成数据上，表1记录双条件方法的误差为0.30，单条件基线为0.40",
+      "method_anchor": "materials/own-paper.md#method",
+      "evidence_anchors": ["materials/own-paper.md#table-1", "materials/own-paper.md#result"],
+      "scope": "仅限人工构造数据与表中误差指标，不声称统计显著性或真实任务增益。"
+    }
+  ]
+}

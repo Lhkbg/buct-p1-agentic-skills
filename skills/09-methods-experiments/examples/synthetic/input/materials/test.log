@@ -1,0 +1,2 @@
+phase=testing hardware=NVIDIA A100 80GB seeds=11,22,33 repeats=3
+evaluation metric=macro_f1 statistic=mean_and_standard_deviation repeats=3 seeds=11,22,33

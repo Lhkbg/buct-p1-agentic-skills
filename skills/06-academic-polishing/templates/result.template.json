@@ -1,0 +1,29 @@
+{
+  "case_id": null,
+  "output_contract": {},
+  "status": "failed",
+  "primary_output": {
+    "path": "polished.md",
+    "media_type": "text/markdown"
+  },
+  "sources": [],
+  "uncertainty": [],
+  "material_gaps": [],
+  "human_review": [],
+  "change_records": {
+    "path": "changes.json",
+    "readable_path": "changes.md",
+    "count": 0
+  },
+  "qa": {
+    "automated": {
+      "path": "qa-report.json",
+      "status": "not_run"
+    },
+    "manual": {
+      "readback": "not_run",
+      "back_translation": "not_applicable",
+      "notes": ""
+    }
+  }
+}

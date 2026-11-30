@@ -1,0 +1,16 @@
+{
+  "error_count": 0,
+  "errors": [],
+  "required_fields": [
+    "case_id",
+    "change_records",
+    "glossary",
+    "main_output",
+    "qa",
+    "sources",
+    "status",
+    "structured_output",
+    "uncertainty"
+  ],
+  "status": "pass"
+}

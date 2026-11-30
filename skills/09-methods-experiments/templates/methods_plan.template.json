@@ -1,0 +1,17 @@
+{
+  "case_id": "COPY_FROM_CASE",
+  "parameters": [],
+  "steps": [],
+  "settings": [],
+  "datasets": [],
+  "evaluation": [],
+  "baselines": [],
+  "reproducibility": {
+    "code_version": {"value": null, "evidence": []},
+    "environment": {"value": null, "evidence": []},
+    "data_access": {"value": null, "evidence": []},
+    "commands": []
+  },
+  "limitations": [],
+  "gaps": []
+}
