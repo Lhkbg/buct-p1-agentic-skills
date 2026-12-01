@@ -6,7 +6,7 @@
 
 原 v1 目录保持不改动。逐文件 SHA-256 对照表明，v1 的 15 个文件与官方 attempt `131578` 对应 Harbor 包中的 `outputs/submission/` 完全一致。该 attempt 的官方最终分为 **48/100**；现有公开信息没有评分子项或足够堆栈，故不把该分数归因于某一个已修复缺陷，也不预测 v2 的官方分数。
 
-v2 使用独立目录和 Skill 名 `reference-citation-manager-v2`，核心版本为 `2.0.0`。GitHub 发布目录为 `skills/07-reference-management-v2`，包内 `GITHUB_URL.txt` 指向该公开路径；旧 v1 目录和地址继续保留。
+v2 使用独立目录和 Skill 名 `reference-citation-manager-v2`，核心版本为 `2.0.0`。GitHub 发布目录为 `skills/07-reference-management-v2`，包内 `GITHUB_URL.txt` 指向该公开路径；旧 v1 目录和地址继续保留。2026-12-01 已推送并回读远端 `main=d3cd7eef265b945f7565a68b5f56275bac83734c`。
 
 ## 2. 主要修正
 
@@ -61,7 +61,7 @@ PYTHONDONTWRITEBYTECODE=1 python submission/scripts/check_skill.py --root submis
 
 官方 Playground CLI 0.1.59 的 `submit --dry-run` 通过，仅构建本地包，未创建 attempt、未上传、未提交。生成 `harbor/07-product-arena-03-429cc14d-v2.zip`：
 
-- 大小：815,238 字节；SHA-256：`cd11be7e7d556fb53bad80f6fcc9fa8a0333564145242cef2ac305d18f84028e`。
+- 大小：817,068 字节；SHA-256：`c0d33a9b5107b9260e57426395dd839e980a59c74441e20d242537c635b4e519`。
 - ZIP CRC 通过，共 60 个条目；`arm_manifest.json`、`traces/trace.jsonl` 和 `outputs/submission/SKILL.md` 均存在。
 - `native_trace/` 恰有一个文件；16 个归档 Skill 文件与当前 `submission/` 逐字节一致；无 `__pycache__` 或 `.pyc`。
 - `GITHUB_URL.txt` 指向本仓库的 `skills/07-reference-management-v2` 公开目录。
