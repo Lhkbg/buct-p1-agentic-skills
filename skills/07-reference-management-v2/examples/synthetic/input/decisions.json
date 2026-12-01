@@ -1,0 +1,23 @@
+{
+  "citation_insertions": [
+    {
+      "claim_id": "C0001",
+      "entry_ids": ["adaptive2024"],
+      "position": "before_punctuation",
+      "rationale": "合成正式版条目的题名直接对应方法甲的稳定性论断；此处仅演示流程",
+      "evidence": {"source_entry": "adaptive2024", "locator": "title", "quote": "Adaptive Sampling for Stable Scientific Models"}
+    }
+  ],
+  "citation_deletions": [
+    {"claim_id": "C0002", "number": 1, "reason": "合成综述只作背景，任务明确要求删除此句引文"}
+  ],
+  "block_moves": [
+    {"block_id": "B0007", "before_block_id": "B0003", "reason": "按合成任务调换方法段落以验证全局连锁改号"}
+  ],
+  "dedup_decisions": [
+    {"candidate_id": "D0001", "action": "merge", "keep": "adaptive2024", "remove": "preprint2023", "reason": "合成记录具有相同 arXiv ID 与规范化题名，指定保留正式版"},
+    {"candidate_id": "D0002", "action": "reject", "reason": "DOI、页码与出版类型均不同，会议扩展研究不得并入期刊记录"},
+    {"candidate_id": "D0003", "action": "reject", "reason": "年份和出版类型不同，会议扩展版不是该预印本的同一记录"}
+  ],
+  "options": {"bibliography_scope": "cited", "citation_style": "bracket", "reference_format": "gbt7714", "require_doi": false}
+}

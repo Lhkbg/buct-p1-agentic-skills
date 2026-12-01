@@ -1,0 +1,272 @@
+{
+  "deliverable": "editable_manuscript_and_synchronized_references",
+  "citation_style": "numeric",
+  "language": "zh-CN",
+  "require_doi": false,
+  "custom_contract_field": "preserved-verbatim",
+  "case_id": "synthetic-reference-cascade-001",
+  "status": "success",
+  "phase": "complete",
+  "skill_version": "2.0.0",
+  "artifacts": {
+    "manuscript.md": "manuscript.md",
+    "references.md": "references.md",
+    "library.bib": "library.bib",
+    "library.ris": "library.ris",
+    "changes.json": "changes.json",
+    "verification.json": "verification.json",
+    "coverage.json": "coverage.json",
+    "reference-management-bundle.zip": "reference-management-bundle.zip"
+  },
+  "sources": [
+    {
+      "path": "case.json",
+      "role": "case",
+      "sha256": "7dd32276582bdded259b55bbf0e1a8325318c8d0d54cf0ea95b1b921b9d4e545"
+    },
+    {
+      "path": "materials/library.bib",
+      "role": "library",
+      "sha256": "e82ad66f7d2593b6359c91941feeed720c75ffc91c3f2896ec843f6c5363add7"
+    },
+    {
+      "path": "materials/manuscript.md",
+      "role": "manuscript",
+      "sha256": "fb373d6cee25fb38a91ec034d318c6bfa1e306caa32ddfe70f2eab6e8f6a76aa"
+    },
+    {
+      "path": "task.md",
+      "role": "task",
+      "sha256": "fafc1e3f8a85102080e0216be306afc8467b78aae3394c3c639bcd1d1cbba71e"
+    },
+    {
+      "entry_id": "methodb2022",
+      "source": "materials/library.bib",
+      "doi": "10.1000/synthetic.methodb",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    },
+    {
+      "entry_id": "adaptive2024",
+      "source": "materials/library.bib",
+      "doi": "10.1000/synthetic.published",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    },
+    {
+      "entry_id": "figure2021",
+      "source": "materials/library.bib",
+      "doi": "10.1000/synthetic.figure",
+      "url": null,
+      "verification": "syntax_valid_not_online_verified"
+    }
+  ],
+  "uncertainty": [
+    {
+      "code": "merged_field_conflict",
+      "entry_id": "adaptive2024",
+      "field": "year",
+      "kept": "2024",
+      "removed": "2023"
+    },
+    {
+      "code": "uncited_library_entry",
+      "entry_id": "review2020"
+    },
+    {
+      "code": "uncited_library_entry",
+      "entry_id": "conference2024"
+    }
+  ],
+  "change_records": [
+    {
+      "action": "dedup_merge",
+      "candidate_id": "D0001",
+      "keep": "adaptive2024",
+      "remove": "preprint2023",
+      "signals": [
+        "exact_arxiv_id",
+        "exact_normalized_title",
+        "author_overlap_1.000"
+      ],
+      "conflicts": [
+        "year_differs:2024vs2023"
+      ],
+      "blocking_keys": [
+        "arxiv:2401.00001",
+        "author_family_title_prefix:smith@adaptivesamplingforstablescienti",
+        "author_title_prefix:smitha@adaptivesamplingforstablescienti",
+        "title:adaptivesamplingforstablescientificmodels"
+      ],
+      "reason": "合成记录具有相同 arXiv ID 与规范化题名，指定保留正式版"
+    },
+    {
+      "action": "dedup_reject",
+      "candidate_id": "D0002",
+      "left": "adaptive2024",
+      "right": "conference2024",
+      "reason": "DOI、页码与出版类型均不同，会议扩展研究不得并入期刊记录"
+    },
+    {
+      "action": "dedup_reject",
+      "candidate_id": "D0003",
+      "left": "preprint2023",
+      "right": "conference2024",
+      "reason": "年份和出版类型不同，会议扩展版不是该预印本的同一记录"
+    },
+    {
+      "action": "citation_insert",
+      "claim_id": "C0001",
+      "entry_ids": [
+        "adaptive2024"
+      ],
+      "before": "方法甲在小样本上更稳定。",
+      "rationale": "合成正式版条目的题名直接对应方法甲的稳定性论断；此处仅演示流程",
+      "evidence": {
+        "source_entry": "adaptive2024",
+        "locator": "title",
+        "quote": "Adaptive Sampling for Stable Scientific Models",
+        "match": {
+          "kind": "entry_field",
+          "entry_id": "adaptive2024",
+          "field": "title",
+          "start": 0,
+          "end": 46,
+          "exact": true
+        },
+        "semantic_support": "agent_asserted; exact quote matching is not semantic verification"
+      },
+      "position": "before_punctuation",
+      "semantic_support": "agent rationale recorded separately from exact quote validation",
+      "block_id": "B0003",
+      "after_fragment": "方法甲在小样本上更稳定[@adaptive2024]。"
+    },
+    {
+      "action": "citation_delete",
+      "claim_id": "C0002",
+      "before": "[1]",
+      "retained_numbers": [],
+      "reason": "合成综述只作背景，任务明确要求删除此句引文",
+      "requested_number": 1,
+      "requested_entry_id": null,
+      "block_id": "B0005",
+      "after_fragment": "已有综述支持这一判断。"
+    },
+    {
+      "action": "block_move",
+      "block_id": "B0007",
+      "block_ids": [
+        "B0007"
+      ],
+      "before_block_id": "B0003",
+      "after_block_id": null,
+      "effective_target_id": "B0003",
+      "heading_section_move": false,
+      "reason": "按合成任务调换方法段落以验证全局连锁改号"
+    },
+    {
+      "action": "reference_mapping_resolved_by_approved_merge",
+      "number": 5,
+      "entry_id": "adaptive2024",
+      "candidate_entry_ids": [
+        "adaptive2024",
+        "preprint2023"
+      ]
+    },
+    {
+      "action": "renumber_and_synchronize",
+      "first_appearance_order": [
+        "methodb2022",
+        "adaptive2024",
+        "figure2021"
+      ],
+      "alphabetical_order": [],
+      "entry_number_map": {
+        "methodb2022": 1,
+        "adaptive2024": 2,
+        "figure2021": 3
+      },
+      "old_to_new_number_map": {
+        "2": 1,
+        "3": 3,
+        "4": 2,
+        "5": 2
+      },
+      "reference_count": 3,
+      "citation_style": "bracket",
+      "reference_format": "gbt7714"
+    }
+  ],
+  "action_coverage": {
+    "required_actions": [
+      "citation_insertion",
+      "renumbering",
+      "dedup",
+      "format_conversion"
+    ],
+    "actions": {
+      "citation_insertion": {
+        "status": "completed",
+        "reason": "Validated and applied 1 evidence-bearing insertion decision(s)",
+        "required": true,
+        "disposition_source": "automatic",
+        "observed_status": "completed"
+      },
+      "renumbering": {
+        "status": "completed",
+        "reason": "Recomputed citation order/reference section from the moved and edited block graph",
+        "required": true,
+        "disposition_source": "automatic",
+        "observed_status": "completed"
+      },
+      "dedup": {
+        "status": "completed",
+        "reason": "All 3 candidate pairs have explicit merge/reject decisions",
+        "required": true,
+        "disposition_source": "automatic",
+        "observed_status": "completed"
+      },
+      "format_conversion": {
+        "status": "completed",
+        "reason": "BibTeX and RIS renditions were generated from the audited entry set",
+        "required": true,
+        "disposition_source": "automatic",
+        "observed_status": "completed"
+      },
+      "source_verification": {
+        "status": "not_applicable",
+        "reason": "Offline run: DOI syntax was checked, but registry existence/metadata remain unchecked",
+        "required": false,
+        "disposition_source": "automatic",
+        "observed_status": "not_applicable"
+      },
+      "consistency_audit": {
+        "status": "completed",
+        "reason": "Full-text citation/reference and required-field audit completed",
+        "required": false,
+        "disposition_source": "automatic",
+        "observed_status": "completed"
+      }
+    },
+    "unaddressed_required_actions": []
+  },
+  "conversion_loss_ledger": [],
+  "counts": {
+    "input_entries": 6,
+    "output_entries": 3,
+    "claims": 5,
+    "citation_insertions": 1,
+    "citation_deletions": 1,
+    "block_moves": 1,
+    "dedup_merges": 1,
+    "evidence_quotes_validated": 1
+  },
+  "output_contract": {
+    "deliverable": "editable_manuscript_and_synchronized_references",
+    "citation_style": "numeric",
+    "language": "zh-CN",
+    "require_doi": false,
+    "custom_contract_field": "preserved-verbatim"
+  },
+  "semantic_support": "Agent rationales are separate from mechanical exact-quote validation; lexical candidates are not semantic verification."
+}

@@ -1,0 +1,13 @@
+{
+  "case_id": "synthetic-reference-cascade-001",
+  "synthetic": true,
+  "manuscript": "materials/manuscript.md",
+  "library": "materials/library.bib",
+  "output_contract": {
+    "deliverable": "editable_manuscript_and_synchronized_references",
+    "citation_style": "numeric",
+    "language": "zh-CN",
+    "require_doi": false,
+    "custom_contract_field": "preserved-verbatim"
+  }
+}

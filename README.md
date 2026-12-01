@@ -1,6 +1,6 @@
 # BUCT P1 Agentic Skills
 
-北京化工大学分站赛第一期“AI 文献阅读与学术写作”十项作品。本仓库采用单仓库、多作品目录结构；每个目录都是独立、可安装的 Agent Skill，包含 `SKILL.md`、确定性脚本、规则或模板、`USAGE.md` 和明确标注的 synthetic 示例。
+北京化工大学分站赛第一期“AI 文献阅读与学术写作”十项原始作品，以及参考文献与引用管理的 v2 后续版本。本仓库采用单仓库、多作品目录结构；每个目录都是独立、可安装的 Agent Skill，包含 `SKILL.md`、确定性脚本、规则或模板、`USAGE.md` 和明确标注的 synthetic 示例。
 
 这些作品面向真实输入和动态输出合同，不包含组织方固定案例的预制答案。当前验证均为本地 synthetic 工作流、故障注入和结构检查，不代表组织方固定三案例、官方 DeepSeek Harness、基础 Agent 对照或正式成绩。
 
@@ -14,7 +14,8 @@
 | `skills/04-nanopublication` | `atomic-evidence-nanopublication` | 原子断言、最小充分证据、JSON-LD/Turtle 四图导出 | [使用说明](skills/04-nanopublication/USAGE.md) |
 | `skills/05-literature-knowledge-graph` | `grounded-literature-knowledge-graph` | 双论文证据图谱、实体对齐、关系查询与稳定 ID 增量更新 | [使用说明](skills/05-literature-knowledge-graph/USAGE.md) |
 | `skills/06-academic-polishing` | `academic-language-polishing` | 最小学术润色、逐句修改记录、术语与语义强度守恒 | [使用说明](skills/06-academic-polishing/USAGE.md) |
-| `skills/07-reference-management` | `reference-citation-manager` | 引用定位、编号连锁更新、可解释去重、格式转换与一致性检查 | [使用说明](skills/07-reference-management/USAGE.md) |
+| `skills/07-reference-management` | `reference-citation-manager` | 原始 v1：引用定位、编号连锁更新、可解释去重、格式转换与一致性检查 | [使用说明](skills/07-reference-management/USAGE.md) |
+| `skills/07-reference-management-v2` | `reference-citation-manager-v2` | 独立 v2：严格两阶段决定、证据定位、六动作覆盖、APA7、DOCX 保真与真实预览 | [使用说明](skills/07-reference-management-v2/USAGE.md) · [调研](docs/07-reference-management-v2-github-research.md) · [验证](docs/07-reference-management-v2-validation.md) |
 | `skills/08-introduction-related-work` | `grounded-introduction-related-work` | 证据驱动的引言、相关工作、研究空白和贡献写作 | [使用说明](skills/08-introduction-related-work/USAGE.md) |
 | `skills/09-methods-experiments` | `grounded-methods-experiments` | 从代码、配置和日志形成可复核的方法与实验章节 | [使用说明](skills/09-methods-experiments/USAGE.md) |
 | `skills/10-latex-compilation` | `latex-build-qa` | LaTeX 工程识别、多轮编译、根因诊断、源码与预览交付 | [使用说明](skills/10-latex-compilation/USAGE.md) |
