@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-latex-build-qa-001",
+  "synthetic": true,
+  "main_tex": "project/main.tex",
+  "engine": "pdflatex",
+  "template_required_fields": ["title", "author"],
+  "output_contract": {
+    "manuscript": "Editable LaTeX root and all reachable source files",
+    "build_evidence": "Real bounded-build logs and environment record",
+    "preview": "PDF and first-page PNG when the tools are available",
+    "sources": "Provided-input hashes",
+    "uncertainty": "Explicit semantic and runtime limitations",
+    "change_records": "Snapshot differences and optional provenance notes",
+    "required_artifacts": ["source/project/main.tex", "logs/run_001/build-report.json", "qa_report.json"]
+  }
+}
